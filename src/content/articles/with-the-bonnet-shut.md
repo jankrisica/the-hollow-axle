@@ -7,9 +7,8 @@ types:
 - '37'
 - '39'
 - '51'
-updated: 2026-12-30
+updated: 2026-12-31
 order: 4
-draft: true
 evidence:
 - claim: A hole high in the right side of the bonnet marks a supercharged Type 35
   level: documented
@@ -38,9 +37,9 @@ sources:
 - title: 'Bonhams: 1926 Type 39A, chassis 4802'
   url: https://cars.bonhams.com/auction/14802/lot/727/one-of-the-first-three-supercharged-grand-prix-bugattis-the-ex-works-team-bartolomeo-costantini1926-bugatti-type-39a-grand-prix-racing-two-seater-chassis-no-4802-engine-no-76/
   note: Radiator widths and the bonnet hole.
-- title: Bugatti Type 35 Grand Prix Car and its Variants (PDF)
-  url: https://porschecarshistory.com/wp-content/old/biblio5/05/Bugatti%20Type%2035%20Grand.pdf
-  note: Radiators and drum sizes by type.
+- title: 'Lance Cole: Bugatti Type 35 Grand Prix Car and its Variants, Pen & Sword, 2019'
+  url: https://www.pen-and-sword.co.uk/Bugatti-Type-35-Grand-Prix-Car-and-its-Variants/p/16759
+  note: Book, publisher's page. Radiators and drum sizes by type.
 - title: 'Bugatti Owners'' Club: axle, wheel and brake spares'
   url: https://www.bugatti.co.uk/spares-online/axle-wheel-brake-spares
 - title: 'Artcurial: 1926 Bugatti 37A'
@@ -64,7 +63,7 @@ The first Type 35s had a narrow radiator that tapered. More power made more heat
 | --- | --- | --- |
 | Early, narrow | not found | Early 35, 35A, 37 |
 | Targa | 310 mm | From mid-1926, the 35T and first blown cars |
-| Miramas | 350 mm, parallel sides | From 1927, above all the 35B |
+| Miramas | 350 mm | From 1927, above all the 35B |
 
 Miramas is also the circuit where the 1926 French Grand Prix was held.
 

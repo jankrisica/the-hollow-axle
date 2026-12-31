@@ -5,24 +5,23 @@ section: Workshop
 types: ['35', '51']
 updated: 2026-12-31
 order: 2
-draft: true
 evidence:
 - claim: The axle was forged, bored through, closed at the ends and then bent
-  level: documented
-  why: A dimensioned drawing from 1971 and the Bugatti revue describe the same sequence. Bugatti's own press office also calls it hollow, forged and sealed at the ends.
-- claim: Tube 47 mm across, bore 28 mm, springs 632 mm apart
   level: probable
-  why: From the 1971 drawing, which is a later redrawing and not a factory sheet.
+  why: The Bugatti revue describes these steps in this order. Bugatti's own press office also calls the axle hollow, forged and sealed at the ends.
 - claim: The bore opens into the window for the spring
   level: probable
-  why: Visible on a photograph of a Type 51 axle, in the place where the drawing puts the bore.
+  why: Visible on a photograph of a Type 51 axle.
 - claim: The finished axle weighs about ten kilograms
   level: probable
-  why: Bugatti's figure. The tube alone works out at about 10.5 kg from the drawing, so it is the right order.
+  why: Bugatti's figure, from a press release.
+- claim: Many original axles were badly worn by the 1980s
+  level: probable
+  why: Ivan Dutton's experience, as told with his film.
 sources:
-- title: 'Drawing: Bugatti Type 35 G.P., Front Axle, drawn by A.T., July 1971'
-  incomplete: true
-  note: Reproduced in a book. Title, author and page still to be added.
+- title: 'Shed Racing: Bugatti Type 35 Hollow Front Axle, The Forging Process'
+  url: https://www.youtube.com/watch?v=TauDPvBwodM
+  note: Film about modern copies of the axle. Ivan Dutton's channel.
 - title: 'The Bugatti revue 7-3: Bugatti T35, Line Perfect'
   url: https://bugattirevue.com/revue19/t35.htm
 - title: 'Bugatti: Type 35, the world''s most successful racing car'
@@ -37,27 +36,31 @@ The springs of a Type 35 do not hang from the front axle, and they are not clamp
 
 To make that possible, the axle was made the hard way.
 
-## Three steps
+## The order of work
 
-<figure class="wide"><img src="/figures/axle-steps.svg" alt="Three stages of the axle: a straight forging bored right through with tilted spring seats; the same piece with its ends closed; the finished axle bent to shape with the seats upright" width="1280" height="580"><figcaption>Own drawing, after the dimensions of a 1971 drawing. Dashed lines show the bore.</figcaption></figure>
+1. **Forge it straight.** The axle starts as a straight bar.
+2. **Bore it.** One long hole goes right across the middle.
+3. **Cut two windows.** These are the square openings for the springs.
+4. **Close the ends.** The tips are forged solid again. From now on nobody can see that the axle is hollow.
+5. **Bend it.** Only now does the middle drop and the axle take its shape. Then it is machined and polished.
 
-1. **Forge and bore.** A straight piece, 1160 mm long, already has its two spring seats. A 28 mm hole runs from one end to the other.
-2. **Close the ends.** The tips are forged solid. From now on nobody can see that the axle is hollow.
-3. **Bend.** Only now does the middle drop and the axle take its shape.
+The bending comes last, and that is the difficult part. The windows are cut while the bar is straight, so the smith had to know beforehand where the bend would leave them.
 
-Look at the spring seats in the first step. They are tilted. They come upright only when the axle is bent, so the smith had to know beforehand how far they would turn.
+## Watch it being done
+
+<figure class="wide film"><a href="https://www.youtube.com/watch?v=TauDPvBwodM" data-video="TauDPvBwodM"><b>Play the film</b><span>Bugatti Type 35 Hollow Front Axle: The Forging Process</span></a><figcaption>Film by Shed Racing, Ivan Dutton's channel. In the 1980s he found many original axles badly worn, and began forging accurate copies by traditional methods. The film loads from YouTube when you press play.</figcaption></figure>
 
 ## Why go to the trouble?
 
-The wall of the tube is 9.5 mm thick. By our arithmetic, the hole takes away about 35 per cent of the steel but only about 13 per cent of the stiffness in bending. Metal in the middle of a bar does little work.
+Metal in the middle of a bar does little of the work when the bar is bent. Take it out and you lose a good deal of weight but little stiffness. Bugatti gives the finished axle as about ten kilograms.
 
-A lighter axle also lets the wheels follow the road more easily.
+A light axle also lets the wheels follow the road more easily.
+
+There is one more advantage. The springs are held in their windows by wedges, not bolts. Change the wedge and you change the angle of the axle.
 
 ## What you see when the spring is out
 
-<figure class="wide"><img src="/figures/spring-seat.svg" alt="A spring seat seen from the front, first with the leaf spring in place, then empty, with the bore visible in the side wall" width="1240" height="470"><figcaption>Own drawing. The number of leaves is simplified.</figcaption></figure>
-
-Each seat has a window of 41 by 47 mm. Its sides are not flat but very slightly domed, on a radius of 200 mm.
+<figure class="wide"><img src="/figures/spring-seat.svg" alt="A spring seat seen from the front, first with the leaf spring in place, then empty, with the bore visible in the side wall" width="1240" height="470"><figcaption>Own sketch, not to scale.</figcaption></figure>
 
 With the spring in place, that is all there is to see. Take the spring out, and there is a hole in the wall of the window: the bore, on its way through. We have seen it on an axle from a Type 51 too.
 

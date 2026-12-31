@@ -4,9 +4,8 @@ summary: Chassis 4914 won the first Monaco Grand Prix and was never restored. It
 section: Cars
 types:
 - '35'
-updated: 2026-12-30
+updated: 2026-12-31
 order: 7
-draft: true
 evidence:
 - claim: 4914 was green when it won at Monaco in 1929
   level: documented

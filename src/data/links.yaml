@@ -58,7 +58,7 @@
   group: To watch
   name: 1928 Type 35C Grand Prix
   url: https://www.youtube.com/watch?v=EvqnJ334rDk
-  text: Film by the auction house Gooding & Company about a restored car it was offering. Lovely to look at, but remember who is selling.
+  text: Film by the auction house Gooding & Company about chassis 4871, a car that was never made to look new. Lovely to look at, but remember who was selling.
 - id: motorikonen-bugatti-type-35-with-julius-kruta
   group: To watch
   name: 'Motorikonen: Bugatti Type 35 with Julius Kruta'
@@ -69,11 +69,36 @@
   name: Shed Racing
   url: https://www.youtube.com/channel/UCjcciK3ZjsLCsUA33QQ0Z4A
   text: Ivan Dutton's own YouTube channel. He is in his eighties and still mending, tuning and explaining.
+- id: hollow-front-axle-forging
+  group: To watch
+  name: Forging a hollow front axle
+  url: https://www.youtube.com/watch?v=TauDPvBwodM
+  text: How Ivan Dutton makes copies of the hollow front axle of the Type 35 and 51, using traditional forging. From Shed Racing.
+- id: type-37-clutch
+  group: To watch
+  name: Type 37 clutch at work
+  url: https://www.youtube.com/watch?v=afeXuGMNzU0
+  text: Under two minutes by Mark McKibbin on the unusual clutch action of a Grand Prix Bugatti, which he says is very hard to follow from drawings.
+- id: type-35-gearbox
+  group: To watch
+  name: Type 35 gearbox demonstrated
+  url: https://www.youtube.com/watch?v=9xG13Z46lE8
+  text: Eight minutes with a Type 35 gearbox, demonstrated and put in context with the history of the car. The title and description are in Czech.
+- id: garage-novo-film
+  group: To watch
+  name: "L'Art Novo"
+  url: https://www.youtube.com/watch?v=sLNiFENrSkI
+  text: Seven-minute Petrolicious film about Garage Novo and its Bugattis. Jean Novo says that driving one feels to him as natural as driving a modern car.
+- id: dubonnet-type-35
+  group: To watch
+  name: '100 Years Later: chassis 4791'
+  url: https://www.youtube.com/watch?v=YZJljwJVi-I
+  text: Seven-minute film by the dealer William I'Anson about a Type 35 of 1926 that belonged to Prince Bertil of Sweden. He says it is also the car in which André Dubonnet won the Grand Prix d'Alsace. We have not seen the proof.
 - id: type-35c-pure-sound
   group: To watch
   name: Type 35C, pure sound
   url: https://www.youtube.com/watch?v=gD0g8ggGPTo
-  text: A 1928 Type 35C at the Concorso d'Eleganza Villa d'Este in 2024. Turn the volume up.
+  text: Chassis 4871, a 1928 Type 35C, at the Concorso d'Eleganza Villa d'Este in 2024. Turn the volume up.
 - id: 1932-bugatti-type-59-grand-prix-build
   group: Builds worth following
   name: 1932 Bugatti Type 59 Grand Prix build
@@ -85,3 +110,9 @@
   name: Barlow.Jobs
   url: https://www.instagram.com/barlow.jobs/
   text: The same builder on Instagram. Shorter updates from the Type 59 project.
+- id: znovuzrozeni-bugatti
+  group: Builds worth following
+  name: Znovuzrození Bugatti (Bugatti Reborn)
+  url: https://www.youtube.com/watch?v=AefEROUNA_M
+  text: 'Nine-minute Czech short film by Petr Kašpar. A boy falls for a Type 35, visits Eliška Junková with his father and, as a grown man, has a copy built, starting with the radiator. Invented, but very close to the life of Ladislav Samohýl, whose company in Zlín builds Type 35 replicas.'
+  place: Zlín, Czech Republic

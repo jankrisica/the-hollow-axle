@@ -54,7 +54,7 @@ s3+=''.join(f'<path transform="translate(0 {o})" d="{BORE}" {dash}/>' for o in(-
 s3+=''.join(f'<path d="{crown(x,-41)}" fill="#fff" {d.replace(chr(102)+"ill="+chr(34)+"none"+chr(34),"")}/><path d="{window(x,-41)}" fill="{BL}" fill-opacity=".18" {d.replace(chr(102)+"ill="+chr(34)+"none"+chr(34),"")}/>' for x in(-316,316))+'</g>'
 svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 580"><rect width="1280" height="580" fill="#fff"/>'
 svg+=step(1,95,'Forged straight, bored through, seats tilted',s1)+step(2,285,'Ends forged solid',s2)+step(3,475,'Bent: the middle drops and the seats come upright',s3)+'</svg>'
-W('figures/axle-steps.svg',svg)
+open('sources-private/axle-steps.svg','w').write(svg) # not on the site until its source is known
 # --- figure 2: spring seat, with and without the spring
 def arm(cx): # tube behind the seat, 2.6 px per mm
     k=2.6;f=lambda X,Y:(cx+(X+316)*k,175+(Y+41)*k)

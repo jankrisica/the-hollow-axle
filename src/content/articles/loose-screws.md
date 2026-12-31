@@ -7,9 +7,8 @@ types:
 - '37'
 - '39'
 - '51'
-updated: 2026-12-30
+updated: 2026-12-31
 order: 6
-draft: true
 evidence:
 - claim: The wire stops the body screws from working out
   level: documented
