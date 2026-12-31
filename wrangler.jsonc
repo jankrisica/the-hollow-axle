@@ -2,5 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "the-hollow-axle",
   "compatibility_date": "2026-12-31",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "thehollowaxle.com", "custom_domain": true },
+    { "pattern": "www.thehollowaxle.com", "custom_domain": true }
+  ]
 }
