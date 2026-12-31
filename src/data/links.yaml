@@ -1,0 +1,87 @@
+- id: julien-dubrulle
+  group: Restorers
+  name: Julien Dubrulle
+  url: http://www.noretal.fr/
+  text: Independent Bugatti specialist offering restoration, maintenance, sales and historical expertise. Site in French.
+- id: ivan-dutton-ltd
+  group: Restorers
+  name: Ivan Dutton Ltd
+  url: https://www.duttonbugatti.co.uk/
+  text: Restoration, repair and parts for Molsheim cars. Founded by Ivan Dutton and now run by his son Tim.
+  place: Ickford, Buckinghamshire, England
+- id: rajtr-classic-cars
+  group: Restorers
+  name: Rajtr Classic Cars
+  url: https://www.rcc.cz/projekt/bugatti-t50-1931/
+  text: Worked on a 1931 Type 50 with Prague coachwork in 2014–2015, repairing the original upholstery instead of replacing it.
+  place: Slaný, Czech Republic
+- id: sargent-metal-works
+  group: Restorers
+  name: Sargent Metal Works
+  url: https://sargentmetalworks.com/current-projects
+  text: Scott Sargent oversaw the two-year restoration of Peter Williamson's Type 57SC Atlantic, Best in Show at Pebble Beach in 2003.
+  place: Vermont, USA
+- id: alsace-automotive-solutions
+  group: Parts and engines
+  name: Alsace Automotive Solutions
+  url: https://alsaceautomotive.com/parts-for-sale
+  text: Sells original and replica parts, from magnetos and brake drums up to whole gearboxes and engines.
+- id: tous-les-moteurs
+  group: Parts and engines
+  name: Tous Les Moteurs
+  url: https://www.touslesmoteurs.fr/2021/09/17/refabrication-dun-moteur-bugatti-type-50/
+  text: Built a complete new Type 50 engine with Atelier GTC over four years. The block was cast in the Czech Republic. Article in French.
+  place: Champigny-sur-Marne, France
+- id: gubs-garage
+  group: Collections
+  name: Gubsø Garage
+  url: https://www.visitdenmark.com/denmark/plan-your-trip/gubso-garage-exhibition-and-guided-tours-gdk1122973
+  text: Marc Vogel's private collection, centred on prewar Bugattis. By appointment only, so write before you drive.
+  place: Lake District, Denmark
+- id: nationales-automuseum-the-loh-collection
+  group: Collections
+  name: Nationales Automuseum, The Loh Collection
+  url: https://www.nationalesautomuseum.de/
+  text: Home of chassis 4914, the unrestored Type 35B that won the first Monaco Grand Prix in 1929.
+  place: Dietzhölztal, Germany
+- id: blacktag-octane
+  group: To watch
+  name: Blacktag Octane
+  url: https://www.youtube.com/@BlacktagOctane/playlists
+  text: Paula and Colin repair and look after historic cars, prewar Bugattis from Colin's collection among them.
+- id: tim-s-world
+  group: To watch
+  name: Tim's world
+  url: https://www.duttonbugatti.co.uk/videos/
+  text: Tim Dutton's workshop videos, begun during lockdown, and a long podcast interview about racing and restoring Grand Prix Bugattis.
+- id: 1928-type-35c-grand-prix
+  group: To watch
+  name: 1928 Type 35C Grand Prix
+  url: https://www.youtube.com/watch?v=EvqnJ334rDk
+  text: Film by the auction house Gooding & Company about a restored car it was offering. Lovely to look at, but remember who is selling.
+- id: motorikonen-bugatti-type-35-with-julius-kruta
+  group: To watch
+  name: 'Motorikonen: Bugatti Type 35 with Julius Kruta'
+  url: https://www.youtube.com/watch?v=dRiqiyqg9dg
+  text: Hans Neubert talks to Bugatti's former head of heritage about wheels, screws, prize money and a spaghetti machine. In German.
+- id: shed-racing
+  group: To watch
+  name: Shed Racing
+  url: https://www.youtube.com/channel/UCjcciK3ZjsLCsUA33QQ0Z4A
+  text: Ivan Dutton's own YouTube channel. He is in his eighties and still mending, tuning and explaining.
+- id: type-35c-pure-sound
+  group: To watch
+  name: Type 35C, pure sound
+  url: https://www.youtube.com/watch?v=gD0g8ggGPTo
+  text: A 1928 Type 35C at the Concorso d'Eleganza Villa d'Este in 2024. Turn the volume up.
+- id: 1932-bugatti-type-59-grand-prix-build
+  group: Builds worth following
+  name: 1932 Bugatti Type 59 Grand Prix build
+  url: https://oldschool.co.nz/index.php?/topic/53938-1932-bugatti-type-59-grand-prix-build/
+  text: 'Forum build diary, running since 2016. A son and his father in New Zealand are making a Type 59 replica: engine blocks cast in home-made sand moulds, chassis rails formed from sheet steel over a mandrel. Start here for the full story.'
+  place: Hawke's Bay, New Zealand
+- id: barlow-jobs
+  group: Builds worth following
+  name: Barlow.Jobs
+  url: https://www.instagram.com/barlow.jobs/
+  text: The same builder on Instagram. Shorter updates from the Type 59 project.

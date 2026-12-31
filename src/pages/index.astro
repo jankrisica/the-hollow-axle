@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import hero from '../assets/type-35b-4959.jpg';
+import Base from '../layouts/Base.astro';
+import List from '../layouts/List.astro';
+import { SITE, getArticles } from '../site';
+const articles = await getArticles();
+---
+<Base>
+  <figure class="hero">
+    <Image src={hero} widths={[640, 1100, 1820, 2540]} sizes="100vw" loading="eager" alt="Bugatti Type 35B, chassis 4959, from the left: bare aluminium body with traces of old blue paint and a spare wheel strapped to its side" />
+    <figcaption>
+      <span>Type 35B, chassis 4959. <a href="/articles/lost-for-75-years/">Second in the 1930 Targa Florio, then lost for 75 years.</a></span>
+      <span>Photo: Deborah Del Coro / <a href="https://commons.wikimedia.org/wiki/File:1930_Bugatti_Type_35B_Grand_Prix_(54584014345).jpg">Tomás Del Coro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, background replaced</span>
+    </figcaption>
+  </figure>
+  <section class="intro">
+    <h1>{SITE.tagline}</h1>
+    <div><List articles={articles} /></div>
+  </section>
+</Base>

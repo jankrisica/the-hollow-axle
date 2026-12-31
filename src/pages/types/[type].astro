@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import List from '../../layouts/List.astro';
+import { getArticles, getTypes } from '../../site';
+export async function getStaticPaths() {
+  const articles = await getArticles();
+  return (await getTypes()).map((type) => ({ params: { type }, props: { articles: articles.filter((a) => a.data.types.includes(type)) } }));
+}
+const { type } = Astro.params;
+const { articles } = Astro.props;
+---
+<Base title={`Type ${type}`} description={`Articles about the Bugatti Type ${type}.`}>
+  <div class="page"><h1>Type {type}</h1><List articles={articles} /></div>
+</Base>

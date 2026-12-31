@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const links = await getCollection('links');
+const groups = ['Restorers', 'Builds worth following', 'Parts and engines', 'Collections', 'To watch'];
+---
+<Base title="Links" description="Bugatti restorers, builders, collections and films worth knowing.">
+  <div class="page">
+    <h1>People who keep them running</h1>
+    {groups.map((g) => (
+      <section>
+        <h2>{g}</h2>
+        <ul class="list">
+          {links.filter((l) => l.data.group === g).map(({ data }) => (
+            <li><h3><a href={data.url}>{data.name}</a></h3><p>{data.text}</p>{data.place && <p class="meta">{data.place}</p>}</li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

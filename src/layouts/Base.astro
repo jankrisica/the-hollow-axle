@@ -1,0 +1,40 @@
+---
+import '@fontsource-variable/jost';
+import '../styles/global.css';
+import { SITE, getTypes } from '../site';
+const { title, description = SITE.description, image = '/og.jpg' } = Astro.props;
+const types = await getTypes();
+const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.descriptor}`;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={url} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content={full} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={new URL(image, Astro.site)} />
+  <meta property="og:url" content={url} />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="/">
+      <img class="logo" src="/logo-dark.svg" alt={SITE.name} width="1220" height="124" />
+      <span class="wordmark">{SITE.name}</span>
+      <span class="descriptor">{SITE.descriptor}</span>
+    </a>
+    <nav aria-label="Main">
+      <span class="types"><span>Type</span>{types.map((t) => <a href={`/types/${t}/`}>{t}</a>)}</span>
+      <a href="/links/">Links</a>
+    </nav>
+  </header>
+  <main id="main"><slot /></main>
+  <footer><p>An independent enthusiast site, not affiliated with Bugatti. The name is used only to describe the cars.</p></footer>
+</body>
+</html>
