@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import Photo from '../layouts/Photo.astro';
 import hero from '../assets/type-35b-4959.jpg';
 import Base from '../layouts/Base.astro';
 import List from '../layouts/List.astro';
@@ -8,7 +8,7 @@ const articles = await getArticles();
 ---
 <Base>
   <figure class="hero">
-    <Image src={hero} widths={[640, 1100, 1820, 2540]} sizes="100vw" loading="eager" alt="Bugatti Type 35B, chassis 4959, from the left: bare aluminium body with traces of old blue paint and a spare wheel strapped to its side" />
+    <Photo src={hero} widths={[640, 1100, 1820, 2540]} sizes="100vw" loading="eager" alt="Bugatti Type 35B, chassis 4959, from the left: bare aluminium body with traces of old blue paint and a spare wheel strapped to its side" />
     <figcaption>
       <span>Type 35B, chassis 4959. <a href="/articles/lost-for-75-years/">Second in the 1930 Targa Florio, then lost for 75 years.</a></span>
       <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:1930_Bugatti_Type_35B_Grand_Prix_(54584014345).jpg">Deborah / Tomás Del Coro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>, edited</span>

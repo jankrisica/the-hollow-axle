@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import Photo from '../../layouts/Photo.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/races.css';
 import { getArticles } from '../../site';
@@ -38,7 +38,7 @@ const half = { widths: [400, 720], sizes: '(min-width: 60rem) 34rem, 100vw' };
     </div>
   </div>
   <figure class="band">
-    <Image src={pano} widths={[800, 1568]} sizes="100vw" loading="eager" alt="The rooftops of Caltavuturo packed between pale rocks and dry hills, seen from above" />
+    <Photo src={pano} widths={[800, 1568]} sizes="100vw" loading="eager" alt="The rooftops of Caltavuturo packed between pale rocks and dry hills, seen from above" />
     <figcaption>Caltavuturo, 640 m. The race came through here on every lap. Photo: <a href="https://commons.wikimedia.org/wiki/File:Panorama_di_Caltavuturo.jpg">Davide Mauro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped slightly.</figcaption>
   </figure>
   <div class="race">
@@ -61,21 +61,21 @@ const half = { widths: [400, 720], sizes: '(min-width: 60rem) 34rem, 100vw' };
     </section>
     <div class="cols three">
       <figure>
-        <Image src={madonie} {...third} alt="Olive groves in a wide valley with a steep rock and dark hills under big clouds" />
+        <Photo src={madonie} {...third} alt="Olive groves in a wide valley with a steep rock and dark hills under big clouds" />
         <figcaption>Toward the Madonie. Photo: <a href="https://www.flickr.com/photos/ee_biggs/26480846869/">Biggs</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
       </figure>
       <figure>
-        <Image src={gangi} {...third} alt="A pale road winding up through golden fields to a hilltop town" />
+        <Photo src={gangi} {...third} alt="A pale road winding up through golden fields to a hilltop town" />
         <figcaption>The road to Gangi, east of the 1928 course. Photo: <a href="https://www.flickr.com/photos/micurs/6230500609/">Michele Ursino</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped.</figcaption>
       </figure>
       <figure>
-        <Image src={hillside} {...third} alt="A lone tree on a steep grassy hillside" />
+        <Photo src={hillside} {...third} alt="A lone tree on a steep grassy hillside" />
         <figcaption>A hillside in the Madonie. Photo: <a href="https://www.flickr.com/photos/lorca/1356084015/">Carlo Columba</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
       </figure>
     </div>
     <section class="cols">
       <figure>
-        <Image src={sheet} {...half} alt="Creased and torn time sheet headed Cerda, 19th Targa Florio, Palermo, 6 May 1928, listing starters, cars and start times, with pencilled first-lap times" />
+        <Photo src={sheet} {...half} alt="Creased and torn time sheet headed Cerda, 19th Targa Florio, Palermo, 6 May 1928, listing starters, cars and start times, with pencilled first-lap times" />
         <figcaption>Original time sheet, handed out free on race day, 6 May 1928.</figcaption>
       </figure>
       <div>
@@ -84,7 +84,7 @@ const half = { widths: [400, 720], sizes: '(min-width: 60rem) 34rem, 100vw' };
         <p>Number 58, Junek, Bugatti, off at 8.56. Her row is empty. One lap later she was leading, and nobody wrote it down. Not here, at least.</p>
         <p>Of the 41 lines, 20 say Bugatti. So does the advertisement at the top, where a Palermo firm calls him a wizard of mechanics and itself a wizard of elegance.</p>
         <figure>
-          <Image src={junek} {...half} alt="A Bugatti rounding a bend on a hillside road, with a few spectators standing in the grass above it" />
+          <Photo src={junek} {...half} alt="A Bugatti rounding a bend on a hillside road, with a few spectators standing in the grass above it" />
           <figcaption>Eliška Junková on her way to fifth, 1928. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eliska_Junkova,_cinqu%C3%A8me_de_la_Targa_Florio_1928.jpg">Le Sport Universel Illustré</a>, public domain.</figcaption>
         </figure>
       </div>
@@ -114,11 +114,11 @@ const half = { widths: [400, 720], sizes: '(min-width: 60rem) 34rem, 100vw' };
         <p class="small">Seen at the exhibition <span lang="cs">Vavříny s vůní benzínu</span> (Laurels with a Whiff of Petrol), National Technical Museum, Prague, October 2021. Prizes lent by Ladislav Samohýl.</p>
       </div>
       <figure>
-        <Image src={cups} {...third} alt="Tarnished silver two-handled cup in a display case, with a second silver bowl on a stand behind it" />
+        <Photo src={cups} {...third} alt="Tarnished silver two-handled cup in a display case, with a second silver bowl on a stand behind it" />
         <figcaption>Front: Palermo and Monreale tourist office. Back: Countess Albarese’s prize, 6 May 1928.</figcaption>
       </figure>
       <figure>
-        <Image src={column} {...third} alt="Small dark red model of Trajan’s Column with a bronze figure on top, in a display case" />
+        <Photo src={column} {...third} alt="Small dark red model of Trajan’s Column with a bronze figure on top, in a display case" />
         <figcaption>Trajan’s Column, probably won at the Targa Florio.</figcaption>
       </figure>
     </section>

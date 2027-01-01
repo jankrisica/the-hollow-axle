@@ -1,8 +1,8 @@
 ---
-import { Image } from 'astro:assets';
+import Photo from './Photo.astro';
 const { img } = Astro.props;
 ---
 <figure class="wide">
-  <Image src={img.src} alt={img.alt} widths={[480, 800, 1200, 1500]} sizes="(min-width: 70rem) 64rem, 100vw" loading="eager" />
+  <Photo src={img.src} alt={img.alt} widths={[480, 800, 1200, 1500]} sizes="(min-width: 70rem) 64rem, 100vw" loading="eager" />
   <figcaption>{img.caption} <span class="credit">{img.licence && 'Photo: '}{img.url ? <a href={img.url}>{img.credit}</a> : img.credit}{img.licence && <>, <a href={img.licence}>CC BY-SA</a>, edited</>}</span></figcaption>
 </figure>

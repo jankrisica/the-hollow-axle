@@ -5,7 +5,7 @@ section: Types
 types: ['35', '37', '39']
 updated: 2026-12-31
 order: 3
-draft: true
+draft: false
 image:
   src: ../../assets/ntm-35-radiator.jpg
   alt: 'Front of a blue Type 35 with a dull brass-coloured radiator, a leather strap and chipped paint'
@@ -29,8 +29,7 @@ evidence:
   why: My guess from a note on the same drawing.
 sources:
 - title: 'Drawing: Radiateur Grand Prix 1926, Miramas'
-  incomplete: true
-  note: Seen as a photograph of the framed sheet. Where the photograph comes from is still to be added.
+  note: I know it only from a photograph of the framed sheet, and I don't know who took it or where the sheet hangs.
 - title: 'Bonhams: 1926 Type 39A, chassis 4802'
   url: https://cars.bonhams.com/auction/14802/lot/727/one-of-the-first-three-supercharged-grand-prix-bugattis-the-ex-works-team-bartolomeo-costantini1926-bugatti-type-39a-grand-prix-racing-two-seater-chassis-no-4802-engine-no-76/
   note: The Targa and Miramas widths.

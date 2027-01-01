@@ -1,0 +1,6 @@
+---
+// A resized photo that remembers its original, so the lightbox can show it in full.
+import { Image } from 'astro:assets';
+const props = Astro.props as any;
+---
+<Image {...props} data-full={props.src.src} />

@@ -6,7 +6,7 @@ types:
 - '35'
 updated: 2027-01-01
 order: 2
-draft: true
+draft: false
 image:
   src: ../../assets/ntm-junek-prize.jpg
   alt: 'Small bronze figure of a Roman emperor on top of a dark red column, beside the handle of a silver cup'

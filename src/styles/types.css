@@ -1,0 +1,10 @@
+/* Type pages with a poster. The blue of the 37 comes from the worn bonnet of chassis 37234. */
+.type-37{--ink:#fff6e2;--paper:#27498a;--soft:#d3def2;--line:#6f92cf;--blue:#fff6e2;--sky:#ffd99a;--bar:#16305f}
+.type-37 .top{background:var(--bar)}
+.type-37 .top nav a,.type-37 .top .brand{color:#fff6e2}
+.type-37 a:hover{color:#ffd99a}
+.type-poster{position:relative;overflow:hidden;background:#2c5499}
+.type-poster svg{display:block;width:100%;height:clamp(15rem,33.6vw,34rem)}
+.type-poster h1{position:absolute;left:var(--pad);top:clamp(.75rem,1.6vw,1.75rem);font-weight:700;font-size:clamp(3.25rem,10vw,10rem);line-height:.9;letter-spacing:-.01em;text-transform:uppercase;color:#fff6e2}
+
+.type-37 .top .types>span{color:inherit}

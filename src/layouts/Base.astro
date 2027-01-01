@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/jost';
 import '../styles/global.css';
+import Lightbox from './Lightbox.astro';
 import { SITE, getCars, getTypes } from '../site';
 const { title, description = SITE.description, image = '/og.jpg', theme } = Astro.props; // theme: race pages in poster colours, workshop articles on drawing paper
 const types = await getTypes();
@@ -39,5 +40,6 @@ const url = new URL(Astro.url.pathname, Astro.site);
   </header>
   <main id="main"><slot /></main>
   <footer><p>An independent enthusiast site, not affiliated with Bugatti. <a href="/photographs/">Photographs and credits</a></p></footer>
+  <Lightbox />
 </body>
 </html>

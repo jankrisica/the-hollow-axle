@@ -6,7 +6,7 @@ types:
 - '35'
 updated: 2026-12-30
 order: 5
-draft: true
+draft: false
 evidence:
 - claim: The frame side members were pressed from sheet steel
   level: probable

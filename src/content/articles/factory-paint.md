@@ -7,7 +7,7 @@ types:
 - '37'
 updated: 2026-12-30
 order: 8
-draft: true
+draft: false
 image:
   src: ../../assets/ntm-35-wheel.jpg
   alt: 'Cast aluminium wheel with eight flat spokes, dull and marked with age'
@@ -25,8 +25,7 @@ evidence:
   why: A seller's description of one car.
 sources:
 - title: Magazine article on Brown's CAD model of the Type 35
-  incomplete: true
-  note: Title, issue, year, page and author still to be found.
+  note: I have lost track of which magazine it was. If you recognise the story, please tell me and I will put the name here.
 - title: 'Classic Driver: 1926 Bugatti Type 37, chassis 37103'
   url: https://www.classicdriver.com/en/car/bugatti/type-37/1926/1068037
 ---

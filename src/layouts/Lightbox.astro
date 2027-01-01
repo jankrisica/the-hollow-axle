@@ -1,0 +1,52 @@
+---
+// Click a photo to see it whole, click again for every pixel there is. Needs no library.
+---
+<dialog class="lightbox" aria-label="Photograph, enlarged">
+  <div class="stage"><img alt="" /></div>
+  <p></p>
+  <button class="prev" type="button" aria-label="Previous photograph">‹</button>
+  <button class="next" type="button" aria-label="Next photograph">›</button>
+  <button class="close" type="button" aria-label="Close">×</button>
+</dialog>
+<script>
+  const box = document.querySelector<HTMLDialogElement>('.lightbox')!;
+  const stage = box.querySelector<HTMLElement>('.stage')!;
+  const big = stage.querySelector('img')!;
+  const note = box.querySelector('p')!;
+  const pics = [...document.querySelectorAll<HTMLImageElement>('main figure img')].filter((i) => !i.closest('a'));
+  let at = 0;
+  const fits = () => big.naturalWidth <= stage.clientWidth && big.naturalHeight <= stage.clientHeight;
+  const show = (n: number) => {
+    at = (n + pics.length) % pics.length;
+    const img = pics[at];
+    const file = img.dataset.full ?? img.src;
+    box.classList.remove('full');
+    box.classList.toggle('drawing-shown', file.endsWith('.svg'));
+    big.src = file;
+    big.alt = img.alt;
+    note.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+  };
+  const open = (n: number) => { show(n); box.showModal(); document.documentElement.style.overflow = 'hidden'; };
+  pics.forEach((img, n) => {
+    img.classList.add('zoom');
+    img.tabIndex = 0;
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', `Enlarge: ${img.alt}`);
+    img.addEventListener('click', () => open(n));
+    img.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(n); } });
+  });
+  if (pics.length < 2) box.querySelectorAll<HTMLElement>('.prev,.next').forEach((b) => { b.hidden = true; });
+  big.addEventListener('load', () => box.classList.toggle('more', !fits() || box.classList.contains('drawing-shown')));
+  big.addEventListener('click', (e) => {
+    if (!box.classList.contains('more')) return;
+    const r = big.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    if (box.classList.toggle('full')) stage.scrollTo(x * big.offsetWidth - stage.clientWidth / 2, y * big.offsetHeight - stage.clientHeight / 2);
+  });
+  stage.addEventListener('click', (e) => { if (e.target === stage) box.close(); });
+  box.querySelector('.close')!.addEventListener('click', () => box.close());
+  box.querySelector('.prev')!.addEventListener('click', () => show(at - 1));
+  box.querySelector('.next')!.addEventListener('click', () => show(at + 1));
+  box.addEventListener('keydown', (e) => { if (pics.length < 2) return; if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+  box.addEventListener('close', () => { document.documentElement.style.overflow = ''; pics[at].focus({ preventScroll: true }); });
+</script>

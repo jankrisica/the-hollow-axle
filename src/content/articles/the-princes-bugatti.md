@@ -5,7 +5,7 @@ section: Cars
 types: ['35']
 updated: 2026-12-31
 order: 4
-draft: true
+draft: false
 evidence:
 - claim: André Dubonnet won the Grand Prix d'Alsace on 30 May 1926 in a supercharged 1100 cc Bugatti
   level: documented

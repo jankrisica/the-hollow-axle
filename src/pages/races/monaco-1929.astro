@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import Photo from '../../layouts/Photo.astro';
 import Base from '../../layouts/Base.astro';
 import '../../styles/races.css';
 import { getArticles } from '../../site';
@@ -43,7 +43,7 @@ const half = { widths: [400, 720, 1000], sizes: '(min-width: 60rem) 34rem, 100vw
   <div class="race">
     <section class="cols">
       <figure>
-        <Image src={finish} {...half} alt="Bugatti number 12 about to cross the painted finish line beside the tram tracks, while an official holds the flag and a man waves his hat" />
+        <Photo src={finish} {...half} alt="Bugatti number 12 about to cross the painted finish line beside the tram tracks, while an official holds the flag and a man waves his hat" />
         <figcaption>“Williams” at the finish, 14 April 1929. Photo: <a href="https://commons.wikimedia.org/wiki/File:William_Grover-Williams_at_the_1929_Monaco_Grand_Prix.jpg">Agence Meurisse, gallica.bnf.fr / BnF</a>, public domain, cropped and retouched.</figcaption>
       </figure>
       <div>
@@ -61,7 +61,7 @@ const half = { widths: [400, 720, 1000], sizes: '(min-width: 60rem) 34rem, 100vw
     </section>
     {lap30 && <section class="cols">
       <figure>
-        <Image src={lap30} {...half} alt="A Bugatti rounding a corner at the Casino under a scoreboard that reads 30me tour, 34, 12, 18, with a pale car following" />
+        <Photo src={lap30} {...half} alt="A Bugatti rounding a corner at the Casino under a scoreboard that reads 30me tour, 34, 12, 18, with a pale car following" />
         <figcaption>By the Casino, with lap 30 on the board. Photographer not known.</figcaption>
       </figure>
       <div>
@@ -72,7 +72,7 @@ const half = { widths: [400, 720, 1000], sizes: '(min-width: 60rem) 34rem, 100vw
     </section>}
     <section class="cols">
       <figure>
-        <Image src={number12} {...half} alt="“Williams” in a cloth cap at the wheel of Bugatti number 12, other cars and mechanics behind him" />
+        <Photo src={number12} {...half} alt="“Williams” in a cloth cap at the wheel of Bugatti number 12, other cars and mechanics behind him" />
         <figcaption>“Williams” in number 12. Behind it is number 22, de Rovin’s Delage. Photographer not known.</figcaption>
       </figure>
       <div>
@@ -81,7 +81,7 @@ const half = { widths: [400, 720, 1000], sizes: '(min-width: 60rem) 34rem, 100vw
       </div>
     </section>
     {station && <figure style="max-width:34rem">
-      <Image src={station} {...half} alt="Bugatti number 12 seen from the side in the station hairpin, with two cars coming down the hill behind it" />
+      <Photo src={station} {...half} alt="Bugatti number 12 seen from the side in the station hairpin, with two cars coming down the hill behind it" />
       <figcaption>Number 12 in the station hairpin, two cars coming down the hill after it. Photographer not known.</figcaption>
     </figure>}
     <section class="race-sources">

@@ -5,7 +5,7 @@ section: Cars
 types: ['35']
 updated: 2026-12-31
 order: 2
-draft: true
+draft: false
 image:
   src: ../../assets/4871-dijon-1928.jpg
   alt: 'Jannine Jennky in a Bugatti with the number 74, surrounded by men in caps'
@@ -48,8 +48,7 @@ sources:
   url: https://bid.goodingco.com/lots/view/1-3F6095/1928-bugatti-type-35c-grand-prix
   note: Auction description, 2020. Cites Conway for the Targa Florio.
 - title: Michael Mueller on the BugattiBuilder forum, 29 February 2012
-  incomplete: true
-  note: Link to the post still to be added.
+  note: I have the author and the date, but not the link to the post.
 - title: 'Agence Rol: Mme Jennky on Bugatti, 17 May 1928, Gallica'
   url: https://gallica.bnf.fr/ark:/12148/btv1b53198784s
   note: The photograph shown above, in full size.
