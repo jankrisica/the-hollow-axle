@@ -3,6 +3,7 @@ title: The prince's Bugatti and the race nobody mentioned
 summary: "Chassis 4791 was famous for a Swedish prince who kept it for a year. Now it is also said to have won the first race for the supercharged Bugattis."
 section: Cars
 types: ['35']
+chassis: '4791'
 updated: 2026-12-31
 order: 4
 draft: false

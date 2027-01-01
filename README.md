@@ -23,7 +23,7 @@ Race pages are single files in `src/pages/races/`, each with its own poster colo
 
 Links live in `src/data/links.yaml`. Every link must say what it is about.
 
-Films: paste the embed code from YouTube (Share, Embed) inside `<figure class="wide film">…<figcaption>…</figcaption></figure>`. Use the address `www.youtube-nocookie.com` (the privacy-enhanced mode in the YouTube form), add `loading="lazy"` and leave out the `?si=…` part, which is only a share tag.
+Films: paste the embed code from YouTube (Share, Embed) inside `<figure class="wide film">…<figcaption>…</figcaption></figure>`. Use the address `www.youtube-nocookie.com` (the privacy-enhanced mode in the YouTube form), add `loading="lazy"` and leave out the `?si=…` part, which is only a share tag. On a car page list the films under `films:` in the file of the car instead.
 
 ## Publish our own words and drawings only
 

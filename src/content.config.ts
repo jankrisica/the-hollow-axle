@@ -16,6 +16,7 @@ const articles = defineCollection({
     updated: z.coerce.date(),
     order: z.number(),
     draft: z.boolean().default(false),
+    chassis: z.string().optional(), // lists the article under this number in Cars, for a car without a page of its own
     image: picture(image),
     evidence: z.array(z.object({ claim: z.string(), level, why: z.string() })).min(1),
     sources: z.array(z.object({ title: z.string(), url: z.string().url().optional(), note: z.string().optional(), incomplete: z.boolean().default(false) })).min(1),
@@ -35,6 +36,7 @@ const cars = defineCollection({
     story: z.string().optional(), // id of the article about this car
     image: picture(image),
     facts: z.array(z.object({ label: z.string(), value: z.string() })).min(1),
+    films: z.array(z.object({ id: z.string(), title: z.string(), caption: z.string() })).default([]), // YouTube ids
     life: z.array(z.object({ when: z.string(), what: z.string(), level })).min(1),
     open: z.array(z.string()).min(1),
     sources: z.array(z.object({ title: z.string(), url: z.string().url().optional(), note: z.string() })).min(1),

@@ -24,6 +24,12 @@ const og = data.image && (await getImage({ src: data.image.src, width: 1200, hei
       {story && <p>The story: <a href={`/articles/${story.id}/`}>{story.data.title}</a></p>}
       <h2>How original is it?</h2>
       <Content />
+      {data.films.map((f) => (
+        <figure class="wide film">
+          <iframe width="560" height="315" src={`https://www.youtube-nocookie.com/embed/${f.id}`} title={f.title} frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption>{f.caption}</figcaption>
+        </figure>
+      ))}
       <h2>Its life so far</h2>
       <ol class="life">{data.life.map((e) => (
         <li><b>{e.when}</b><div>{e.what}{e.level !== 'documented' && <span class={e.level}>{LEVELS[e.level]}</span>}</div></li>

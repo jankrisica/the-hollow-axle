@@ -1,17 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
 import List from '../layouts/List.astro';
-import { getCars } from '../site';
+import { getArticles, getCars } from '../site';
 // The page exists only once there is a car to show.
 export async function getStaticPaths() {
   return (await getCars()).length ? [{ params: { section: 'cars' } }] : [];
 }
 const cars = await getCars();
+const stories = (await getArticles()).filter((a) => a.data.chassis);
 ---
 <Base title="Unrestored cars" description="Prewar Bugattis that were repaired when they had to be, but never made new. One page for each chassis.">
   <div class="page">
     <h1>Unrestored cars</h1>
     <p class="lede">These cars were repaired when they had to be, but never made new. Each one has its own page.</p>
-    <div class="prose"><List articles={cars} base="cars" /></div>
+    <div class="prose"><List articles={cars} base="cars" />
+      {stories.length > 0 && <>
+        <h2>Restored, but with a story</h2>
+        <ul class="list">{stories.map(({ id, data }) => (
+          <li><div>
+            <h3><a href={`/articles/${id}/`}>{data.chassis}, Type {data.types[0]}</a></h3>
+            <p>{data.summary}</p>
+          </div></li>
+        ))}</ul>
+      </>}
+    </div>
   </div>
 </Base>
