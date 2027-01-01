@@ -6,3 +6,5 @@ dist/
 .env*
 # scans and other people's material stay out of git
 sources-private/
+# Photos whose source is not known yet: local preview only
+src/assets/races/pending/
