@@ -1,0 +1,39 @@
+---
+import { getImage } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Picture from '../../layouts/Picture.astro';
+import { getArticles, getCars, LEVELS } from '../../site';
+export async function getStaticPaths() {
+  const articles = await getArticles();
+  return (await getCars()).map((car) => ({ params: { id: car.id }, props: { car, story: articles.find((a) => a.id === car.data.story) } }));
+}
+const { car, story } = Astro.props;
+const { data } = car;
+const { Content } = await render(car);
+const og = data.image && (await getImage({ src: data.image.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src;
+---
+<Base title={`${data.model}, chassis ${car.id}`} description={data.summary} image={og}>
+  <article class="page">
+    <h1>{car.id}</h1>
+    <p class="lede">{data.summary}</p>
+    {data.draft && <p class="meta"><b class="draft">Draft</b></p>}
+    <div class="prose">
+      {data.image && <Picture img={data.image} />}
+      <dl class="facts">{data.facts.map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
+      {story && <p>The story: <a href={`/articles/${story.id}/`}>{story.data.title}</a></p>}
+      <h2>How original is it?</h2>
+      <Content />
+      <h2>Its life so far</h2>
+      <ol class="life">{data.life.map((e) => (
+        <li><b>{e.when}</b><div>{e.what}{e.level !== 'documented' && <span class={e.level}>{LEVELS[e.level]}</span>}</div></li>
+      ))}</ol>
+      <h2>Still open</h2>
+      <ul>{data.open.map((q) => <li>{q}</li>)}</ul>
+    </div>
+    <section>
+      <h2>Sources</h2>
+      <ol class="sources">{data.sources.map((s) => <li>{s.url ? <a href={s.url}>{s.title}</a> : s.title} <span>{s.note}</span></li>)}</ol>
+    </section>
+  </article>
+</Base>

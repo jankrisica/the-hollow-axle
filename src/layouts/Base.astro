@@ -1,9 +1,10 @@
 ---
 import '@fontsource-variable/jost';
 import '../styles/global.css';
-import { SITE, getTypes } from '../site';
-const { title, description = SITE.description, image = '/og.jpg' } = Astro.props;
+import { SITE, getCars, getTypes } from '../site';
+const { title, description = SITE.description, image = '/og.jpg', theme } = Astro.props; // theme: race pages in poster colours, workshop articles on drawing paper
 const types = await getTypes();
+const hasCars = (await getCars()).length > 0;
 const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.descriptor}`;
 const url = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -21,20 +22,22 @@ const url = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:image" content={new URL(image, Astro.site)} />
   <meta property="og:url" content={url} />
 </head>
-<body>
+<body class={theme}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <a class="brand" href="/">
-      <img class="logo" src="/logo-dark.svg" alt={SITE.name} width="1220" height="124" />
+      <img class="logo" src={theme === 'targa' || theme === 'workshop' ? '/logo-light.svg' : '/logo-dark.svg'} alt={SITE.name} width="1220" height="124" />
       <span class="wordmark">{SITE.name}</span>
       <span class="descriptor">{SITE.descriptor}</span>
     </a>
     <nav aria-label="Main">
       <span class="types"><span>Type</span>{types.map((t) => <a href={`/types/${t}/`}>{t}</a>)}</span>
+      {hasCars && <a href="/cars/">Cars</a>}
+      <a href="/races/">Races</a>
       <a href="/links/">Links</a>
     </nav>
   </header>
   <main id="main"><slot /></main>
-  <footer><p>An independent enthusiast site, not affiliated with Bugatti.</p></footer>
+  <footer><p>An independent enthusiast site, not affiliated with Bugatti. <a href="/photographs/">Photographs and credits</a></p></footer>
 </body>
 </html>

@@ -1,33 +1,36 @@
 ---
-import { Image, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { getArticles, LEVELS } from '../../site';
+import Picture from '../../layouts/Picture.astro';
+import '../../styles/workshop.css';
+import { getArticles, getCars, LEVELS } from '../../site';
 export async function getStaticPaths() {
   return (await getArticles()).map((article) => ({ params: { id: article.id }, props: { article } }));
 }
 const { data } = Astro.props.article;
 const { Content } = await render(Astro.props.article);
+const car = (await getCars()).find((c) => c.data.story === Astro.props.article.id);
 const img = data.image;
+// Workshop articles look like a drawing sheet. A drawing named after the article opens it.
+const theme = data.section === 'Workshop' ? 'workshop' : undefined;
+const drawings = import.meta.glob('../../drawings/*.svg', { query: '?raw', import: 'default', eager: true });
+const drawing = drawings[`../../drawings/${Astro.props.article.id}.svg`];
 const og = img && (await getImage({ src: img.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src;
-const date = data.updated.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={data.title} description={data.summary} image={og}>
+<Base title={data.title} description={data.summary} image={og} theme={theme}>
   <article class="page">
     <h1>{data.title}</h1>
     <p class="lede">{data.summary}</p>
-    <p class="meta">Updated {date}{data.draft && <b class="draft">Draft</b>}</p>
+    {data.draft && <p class="meta"><b class="draft">Draft</b></p>}
     <div class="prose">
-      {img?.lead && (
-        <figure class="wide">
-          <Image src={img.src} alt={img.alt} widths={[480, 800, 1200, 1500]} sizes="(min-width: 70rem) 64rem, 100vw" loading="eager" />
-          <figcaption>{img.caption} <span class="credit">{img.licence && 'Photo: '}{img.url ? <a href={img.url}>{img.credit}</a> : img.credit}{img.licence && <>, <a href={img.licence}>CC BY-SA</a>, cropped</>}</span></figcaption>
-        </figure>
-      )}
+      {drawing && <div class="wide drawing" tabindex="0" role="group" aria-label="Drawing, scrolls sideways on a small screen" set:html={drawing} />}
+      {img?.lead && <Picture img={img} />}
       <Content />
+      {car && <p>Dates, owners and condition: <a href={`/cars/${car.id}/`}>chassis {car.id}</a></p>}
     </div>
     <section class="evidence">
-      <h2>How sure are we?</h2>
+      <h2>How sure am I?</h2>
       <dl>{data.evidence.map((e) => (
         <div><dt class={e.level}>{LEVELS[e.level]}</dt><dd><strong>{e.claim}.</strong> {e.why}</dd></div>
       ))}</dl>

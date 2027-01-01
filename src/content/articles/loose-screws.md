@@ -1,6 +1,6 @@
 ---
 title: Why the body screws were left loose
-summary: The wire laced along the side of a Grand Prix Bugatti looks like decoration. It is there because the screws were never meant to be tight.
+summary: "The wire along the side of a Grand Prix Bugatti is there because somebody left the screws loose on purpose."
 section: Workshop
 types:
 - '35'
@@ -34,20 +34,16 @@ sources:
   note: In German. Used here through a Czech translation.
 ---
 
-Along the flanks of a Type 35 runs a row of small screws, laced together with wire. It looks like jewellery. It is closer to a seat belt.
+Sooner or later everyone takes a photograph of the wire on a Type 35. It runs along the side of the body from one small screw to the next, neat as embroidery, and it is easy to take it for decoration. In fact it is there because the screws are loose, and they are loose because somebody wanted them that way.
 
-## A body that had to move
+The explanation I like best comes from Malcolm Gentry, writing for the Bugatti Trust. The back half of the frame flexes, and he argues that this was intended. Screw a body down hard on a frame that moves and the two will fight, and thin aluminium does not win that sort of fight. So the screws were left with a little slack and the panels were allowed to shuffle about.
 
-The rear half of the frame flexes, and Malcolm Gentry argues that Bugatti wanted it to. Panels bolted down hard would have fought the frame, and the soft aluminium would have lost. So the screws were left a little slack.
+You can see that it was planned. Each hole in the panel has a brass ring riveted into it, with an opening of about six millimetres for a five-millimetre screw. The panel has room to slide, and the screw wears against the brass instead of chewing up the aluminium.
 
-The panel holes are made for it. Each has a riveted brass ring with an opening of about 6 mm, for a screw of 5 mm. The panel can slide, and the screw rubs on brass instead of tearing the aluminium.
+<figure class="wide"><img src="/figures/ntm-35-wire.jpg" alt="Lower side of an old blue Type 35 with a line of small screws joined by wire running the length of the body" width="810" height="390"><figcaption>The wire on a Type 35 of 1925, running most of the length of the car. <span class="credit">Own photo, National Technical Museum, Prague.</span></figcaption></figure>
 
-## Hence the wire
+The trouble with a loose screw on a bad road is that it does not stay loose for long. It leaves. Hence the wire. The heads have two little wings, so you can turn them with your fingers, and a slot across the middle to lay the wire in. Gentry points out how much time the slot saves, since dropping a wire into a row of slots is far quicker than threading it through a row of holes. Anyone who has ever threaded a needle will believe him. Julius Kruta, who looked after Bugatti's heritage for many years, says that every mechanic had his own way of lacing it.
 
-A slack screw on a rough road will undo itself. The wire holds it. The head has two small wings, so it can be turned by hand, and a slot across the middle. According to Gentry the slot is what makes the job quick: wire drops into a row of slots far faster than it threads through a row of holes.
+Kruta was once asked in an interview why Bugatti needed special screws in the first place. He did not mention the frame at all. They looked good, he said, and you had to buy them from Bugatti.
 
-Julius Kruta, for many years head of heritage at Bugatti, adds that each mechanic laced the wire in his own way.
-
-## And the other reason
-
-Asked in an interview why Bugatti needed screws of his own at all, Kruta gave a shorter answer. They looked good, and you had to buy them from him.
+I suspect that both explanations are true.

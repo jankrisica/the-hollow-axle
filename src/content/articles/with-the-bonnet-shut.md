@@ -1,6 +1,6 @@
 ---
 title: Reading a GP car with the bonnet shut
-summary: A round hole, the width of the radiator and the size of the brake drums say a good deal before anyone reaches for the straps.
+summary: "What the bonnet, the radiator and the brakes will tell you about a Grand Prix Bugatti while its owner is off getting coffee."
 section: Types
 types:
 - '35'
@@ -53,17 +53,15 @@ sources:
   note: Drums on the 37 and 37A.
 ---
 
-You are at a meeting, the car is parked and its owner has gone for coffee. Three things can be read without touching anything.
+Sooner or later you find yourself next to a blue Bugatti whose owner has gone for coffee. You would like to know what it is, and you would also like not to be caught with your hand on the bonnet straps. Luckily a good deal can be read from where you are standing.
 
-## The hole in the bonnet
+Start on the right-hand side and look for a round hole high up in the bonnet. If there is one, the car has a supercharger, or had one when that bonnet was made. The hole is there for the relief valve, and a car without a supercharger has nothing to relieve. If you find the hole low down among the louvres instead, you are probably looking at a Type 51, and may want to stand up a little straighter.
 
-Look at the right side of the bonnet. A round hole high up means a supercharger. It lets the relief valve blow off, and a car without a supercharger has no use for it.
+<figure class="wide"><div class="pair"><img src="/figures/ntm-37a-hole.jpg" alt="Blue bonnet with two rows of louvres and a round hole above the lower row, high on the side" width="870" height="650"><img src="/figures/ntm-51-hole.jpg" alt="Bare metal bonnet with a red-rimmed round hole low down in the middle of the louvres" width="870" height="650"></div><figcaption>Left, a 37A, with the hole high up. Right, a Type 51, with the hole down among the louvres. <span class="credit">Own photos, National Technical Museum, Prague.</span></figcaption></figure>
 
-If the hole sits low, down among the louvres, you are probably looking at a Type 51 instead.
+## The radiator
 
-## The width of the radiator
-
-The first Type 35s had a narrow radiator that tapered. More power made more heat, and the radiator grew in steps.
+Then walk round to the front. The earliest Type 35s had a slim, tapered radiator. As the engines grew stronger they also grew hotter, and the radiator had to keep up.
 
 | Radiator | Width | Where it belongs |
 | --- | --- | --- |
@@ -71,16 +69,12 @@ The first Type 35s had a narrow radiator that tapered. More power made more heat
 | Targa | 310 mm | From mid-1926, the 35T and first blown cars |
 | Miramas | 350 mm | From 1927, above all the 35B |
 
-Miramas is also the circuit where the 1926 French Grand Prix was held.
+The widest one takes its name from Miramas, the track that held the French Grand Prix in 1926. I have not yet found a reliable figure for the narrow one, so if you own one and a tape measure, you are ahead of me.
 
-## The size of the brakes
+## The brakes
 
-There were two sizes of drum, 270 mm and 330 mm. The small one came first and stayed on the ordinary 37. The large one arrived with the more powerful cars, among them the 35B, later examples of the 35C, and the 37A. One auction house calls it an option on the 37A, so do not treat it as a rule.
-
-On cast wheels the drum is part of the wheel, so bigger brakes meant a different wheel.
+The drums came in two sizes, 270 and 330 millimetres. The small ones were there from the beginning and stayed on the ordinary 37. The big ones went to the stronger cars: the 35B, the later 35Cs and the 37A, although one auction house calls them an option on the 37A, so I would not bet money on that. On the cast wheels the drum is part of the wheel, which means that nobody could fit bigger brakes without fitting different wheels.
 
 ## Before you say it out loud
 
-Bonnets, radiators and wheels all come off, and in a hundred years most of them have. Chassis 4802 is a good warning: a works car from 1926 that, when sold by Bonhams, wore the later Miramas radiator instead of its original Targa type.
-
-Three clues that agree make a good guess. The engine and chassis numbers make an answer.
+All of this can be unbolted, and after a hundred years much of it has been. The works car 4802 was born in 1926 with a Targa radiator, and when Bonhams sold it, it was wearing a Miramas. If all three clues agree, you have a decent guess and something to say when the owner comes back. If you want to be certain, you will have to ask him to open the bonnet and show you the numbers, which is usually what he was hoping for anyway.

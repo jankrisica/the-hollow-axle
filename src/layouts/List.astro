@@ -1,15 +1,15 @@
 ---
 import { Image } from 'astro:assets';
-const { articles } = Astro.props;
+const { articles, base = 'articles' } = Astro.props;
 ---
 <ul class="list">
-  {articles.map(({ id, data }: any) => (
+  {articles.map(({ id, data }: any) => ({ id, data, href: `/${base}/${id}/`, title: data.title ?? `${id}, ${data.model}` })).map(({ data, href, title }: any) => (
     <li>
-      {data.image && <a class="thumb" href={`/articles/${id}/`} tabindex="-1" aria-hidden="true"><Image src={data.image.src} alt="" width={480} height={360} fit="cover" /></a>}
+      {data.image && <a class="thumb" href={href} tabindex="-1" aria-hidden="true"><Image src={data.image.src} alt="" width={480} height={360} fit="cover" /></a>}
       <div>
-        <h3><a href={`/articles/${id}/`}>{data.title}</a></h3>
+        <h3><a href={href}>{title}</a></h3>
         <p>{data.summary}</p>
-        <p class="meta">{data.section}{data.draft && <b class="draft">Draft</b>}</p>
+        {(data.section || data.draft) && <p class="meta">{data.section}{data.draft && <b class="draft">Draft</b>}</p>}
       </div>
     </li>
   ))}

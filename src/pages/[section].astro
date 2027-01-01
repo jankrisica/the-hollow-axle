@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import List from '../layouts/List.astro';
+import { getCars } from '../site';
+// The page exists only once there is a car to show.
+export async function getStaticPaths() {
+  return (await getCars()).length ? [{ params: { section: 'cars' } }] : [];
+}
+const cars = await getCars();
+---
+<Base title="Unrestored cars" description="Prewar Bugattis that were repaired when they had to be, but never made new. One page for each chassis.">
+  <div class="page">
+    <h1>Unrestored cars</h1>
+    <p class="lede">These cars were repaired when they had to be, but never made new. Each one has its own page.</p>
+    <div class="prose"><List articles={cars} base="cars" /></div>
+  </div>
+</Base>

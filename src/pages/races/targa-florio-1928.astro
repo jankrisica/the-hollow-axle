@@ -1,0 +1,134 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import '../../styles/races.css';
+import { getArticles } from '../../site';
+import pano from '../../assets/races/targa-caltavuturo.jpg';
+import madonie from '../../assets/races/targa-madonie.jpg';
+import gangi from '../../assets/races/targa-gangi.jpg';
+import hillside from '../../assets/races/targa-hillside.jpg';
+import sheet from '../../assets/races/targa-time-sheet.jpg';
+import junek from '../../assets/races/targa-junek-1928.jpg';
+import cups from '../../assets/races/targa-cups.jpg';
+import column from '../../assets/races/targa-column.jpg';
+const story = (await getArticles()).find((a) => a.id === 'twenty-seconds-ahead');
+const third = { widths: [360, 720], sizes: '(min-width: 60rem) 24rem, 100vw' };
+const half = { widths: [400, 720], sizes: '(min-width: 60rem) 34rem, 100vw' };
+---
+<Base title="Targa Florio 1928" description="Five laps of 108 km through the mountains of Sicily: the road, the heights, an original time sheet and the lap on which Eliška Junková led them all." image="/og-targa-florio-1928.jpg" theme="targa">
+  <div class="poster">
+    <div class="poster-title"><h1>Targa Florio</h1><p>1928</p></div>
+    <div class="profile">
+      <svg role="img" aria-label="Height profile of one 108 km lap: Cerda station near sea level, Cerda village 273 m, Caltavuturo 640 m, Polizzi 917 m, Collesano 500 m, Campofelice 50 m, then about 7 km of coast" viewBox="0 -170 1280 730">
+      <g fill="#F7D277"><path d="M1040 96 L1280 -60 L1280 40 Z"/><path d="M1040 96 L1280 110 L1280 190 Z"/><path d="M1040 96 L1280 270 L1280 370 Z"/><path d="M1040 96 L1180 470 L1080 470 Z"/><path d="M1040 96 L960 470 L840 470 Z"/><path d="M1040 96 L640 400 L480 400 Z"/><path d="M1040 96 L0 330 L0 180 Z"/><path d="M1040 96 L0 20 L0 -130 Z"/><path d="M1040 96 L760 -170 L560 -170 Z"/><path d="M1040 96 L1100 -170 L980 -170 Z"/></g>
+      <circle cx="1040" cy="96" r="74" fill="#FBEBC4"/>
+      <path d="M0 468 L60 468 L146 366 L436 227 L661 122 L919 280 L1091 451 L1166 468 L1280 468 L1280 480 L0 480 Z" fill="#C4472A"/>
+      <path d="M661 122 L919 280 L1091 451 L1166 468 L800 468 L742 352 L690 318 L704 232 Z" fill="#6E2318"/>
+      <path d="M436 227 L470 300 L448 356 L520 468 L330 468 L372 380 Z" fill="#8F2F1E"/>
+      <path d="M146 366 L168 404 L160 468 L60 468 Z" fill="#DE6A3C"/>
+      <path d="M661 122 L600 250 L632 330 L590 468 L520 468 L448 356 L470 300 L436 227 Z" fill="#DE6A3C"/>
+      <path d="M919 280 L905 350 L950 400 L930 468 L1166 468 L1091 451 Z" fill="#8F2F1E"/>
+      <rect x="0" y="466" width="1280" height="94" fill="#16495A"/>
+      <path d="M0 548 H1280" stroke="#2F7184" stroke-width="6"/>
+      <path d="M0 468 L60 468 L146 366 L436 227 L661 122 L919 280 L1091 451 L1166 468 L1280 468" fill="none" stroke="#FFF6DF" stroke-width="7" stroke-linejoin="round"/>
+      <g fill="#FFF6DF" stroke="#2A1712" stroke-width="3"><circle cx="60" cy="468" r="8"/><circle cx="146" cy="366" r="8"/><circle cx="436" cy="227" r="8"/><circle cx="661" cy="122" r="8"/><circle cx="919" cy="280" r="8"/><circle cx="1091" cy="451" r="8"/></g>
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="21" font-weight="600" fill="#2A1712"><text x="130" y="340" text-anchor="end">Cerda</text><text x="130" y="362" text-anchor="end" font-weight="500">273 m</text><text x="418" y="196" text-anchor="end">Caltavuturo</text><text x="418" y="219" text-anchor="end" font-weight="500">640 m</text><text x="661" y="72" text-anchor="middle" font-size="26">Polizzi</text><text x="661" y="98" text-anchor="middle" font-size="22" font-weight="500">917 m</text><text x="938" y="256">Collesano</text><text x="938" y="279" font-weight="500">500 m</text><text class="edge" x="1104" y="416">Campofelice</text><text x="1104" y="439" font-weight="500">50 m</text></g>
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="20" font-weight="500" fill="#FFF6DF"><text x="52" y="510">Start, Cerda station</text><text x="661" y="510" text-anchor="middle">km 56</text><text x="1228" y="510" text-anchor="end">Coast, about 7 km flat out</text></g>
+      </svg>
+    </div>
+  </div>
+  <figure class="band">
+    <Image src={pano} widths={[800, 1568]} sizes="100vw" loading="eager" alt="The rooftops of Caltavuturo packed between pale rocks and dry hills, seen from above" />
+    <figcaption>Caltavuturo, 640 m. The race came through here on every lap. Photo: <a href="https://commons.wikimedia.org/wiki/File:Panorama_di_Caltavuturo.jpg">Davide Mauro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped slightly.</figcaption>
+  </figure>
+  <div class="race">
+    <div class="cols">
+      <p class="big">From the beach to 917 metres and back, five times over. About 1,400 corners a lap, one straight, and nobody thought to call it unreasonable.</p>
+      <p>6 May 1928. Five laps of 108 km, 540 km in all. Albert Divo won for Bugatti in 7 h 20 min 56.6 s. The heights are documented. The distances between villages are drawn by eye, except Polizzi at km 56.</p>
+    </div>
+    <section class="cols map">
+      <figure>
+        <img src="/figures/madonie-1928-poster.svg" width="1000" height="1040" loading="lazy" alt="Map of the circuit: from the start inland through Cerda, Caltavuturo, Polizzi and Collesano, down to the coast at Campofelice and back along a 7 km straight" />
+        <figcaption>One lap in 1928, drawn along today’s roads. Own drawing. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</figcaption>
+      </figure>
+      <div>
+        <h2>Once round the mountains</h2>
+        <p>They drove it anticlockwise. From the railway station at Cerda the road went inland and uphill to Caltavuturo and Polizzi, where there was a depot for fuel and tyres. Then it came down through Collesano to the sea at Campofelice.</p>
+        <p>The only real straight ran along the coast, about seven kilometres of it. After that it was time to turn inland and start again.</p>
+        <p>My line comes out about seven kilometres short of the lap they raced, so the old road must have wandered more somewhere. I don’t know where.</p>
+        {story && <p>What happened on those roads in 1928: <a href={`/articles/${story.id}/`}>{story.data.title}</a>.</p>}
+      </div>
+    </section>
+    <div class="cols three">
+      <figure>
+        <Image src={madonie} {...third} alt="Olive groves in a wide valley with a steep rock and dark hills under big clouds" />
+        <figcaption>Toward the Madonie. Photo: <a href="https://www.flickr.com/photos/ee_biggs/26480846869/">Biggs</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
+      </figure>
+      <figure>
+        <Image src={gangi} {...third} alt="A pale road winding up through golden fields to a hilltop town" />
+        <figcaption>The road to Gangi, east of the 1928 course. Photo: <a href="https://www.flickr.com/photos/micurs/6230500609/">Michele Ursino</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped.</figcaption>
+      </figure>
+      <figure>
+        <Image src={hillside} {...third} alt="A lone tree on a steep grassy hillside" />
+        <figcaption>A hillside in the Madonie. Photo: <a href="https://www.flickr.com/photos/lorca/1356084015/">Carlo Columba</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</figcaption>
+      </figure>
+    </div>
+    <section class="cols">
+      <figure>
+        <Image src={sheet} {...half} alt="Creased and torn time sheet headed Cerda, 19th Targa Florio, Palermo, 6 May 1928, listing starters, cars and start times, with pencilled first-lap times" />
+        <figcaption>Original time sheet, handed out free on race day, 6 May 1928.</figcaption>
+      </figure>
+      <div>
+        <h2>The pencil gave up after one lap</h2>
+        <p>Somebody took this sheet and meant to fill it in. There are five columns for five laps. The pencil got through part of the first.</p>
+        <p>Number 58, Junek, Bugatti, off at 8.56. Her row is empty. One lap later she was leading, and nobody wrote it down. Not here, at least.</p>
+        <p>Of the 41 lines, 20 say Bugatti. So does the advertisement at the top, where a Palermo firm calls him a wizard of mechanics and itself a wizard of elegance.</p>
+        <figure>
+          <Image src={junek} {...half} alt="A Bugatti rounding a bend on a hillside road, with a few spectators standing in the grass above it" />
+          <figcaption>Eliška Junková on her way to fifth, 1928. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eliska_Junkova,_cinqu%C3%A8me_de_la_Targa_Florio_1928.jpg">Le Sport Universel Illustré</a>, public domain.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section>
+      <h2>For one lap, Junek led them all</h2>
+      <div class="scroll" tabindex="0" role="group" aria-label="Chart of positions, scrolls sideways on a small screen">
+      <svg role="img" aria-label="Positions after each lap. Junek: 4th, 1st, 2nd, 2nd, 5th. Divo: 3rd, 3rd, 4th, 3rd, 1st. Campari: 2nd, 2nd, 1st, 1st, 2nd. Conelli: 5th, 4th, 3rd, 4th, 3rd. Chiron: 1st, 5th, 5th, 5th, 4th." viewBox="0 0 1040 420">
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="19" fill="#5A4334"><text x="70" y="22" text-anchor="middle">Lap 1</text><text x="270" y="22" text-anchor="middle">Lap 2</text><text x="470" y="22" text-anchor="middle">Lap 3</text><text x="670" y="22" text-anchor="middle">Lap 4</text><text x="870" y="22" text-anchor="middle">Finish</text><text x="14" y="65">1</text><text x="14" y="125">2</text><text x="14" y="185">3</text><text x="14" y="245">4</text><text x="14" y="305">5</text></g>
+      <g fill="none" stroke="#B59A78" stroke-width="5" stroke-linejoin="round"><path d="M70 58 L270 298 L470 298 L670 298 L870 238"/><path d="M70 118 L270 118 L470 58 L670 58 L870 118"/><path d="M70 178 L270 178 L470 238 L670 178 L870 58"/><path d="M70 298 L270 238 L470 178 L670 238 L870 178"/></g>
+      <path d="M70 238 L270 58 L470 118 L670 118 L870 298" fill="none" stroke="#F6E9CC" stroke-width="17"/>
+      <path d="M70 238 L270 58 L470 118 L670 118 L870 298" fill="none" stroke="#A5351F" stroke-width="10" stroke-linejoin="round"/>
+      <g fill="#A5351F" stroke="#F6E9CC" stroke-width="3"><circle cx="70" cy="238" r="12"/><circle cx="270" cy="58" r="12"/><circle cx="470" cy="118" r="12"/><circle cx="670" cy="118" r="12"/><circle cx="870" cy="298" r="12"/></g>
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="21" font-weight="500" fill="#2A1712"><text x="896" y="65">Divo</text><text x="896" y="125">Campari</text><text x="896" y="185">Conelli</text><text x="896" y="245">Chiron</text><text x="896" y="305" font-weight="700">Junek</text></g>
+      <path d="M0 346 H1040" stroke="#B59A78" stroke-width="2"/>
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="20" font-weight="600" fill="#2A1712" text-anchor="middle"><text x="70" y="382">+33.6 s</text><text x="270" y="382">leads by 19.8 s</text><text x="470" y="382">+2:14.8</text><text x="670" y="382">+58.4 s</text><text x="870" y="382">+8:43.6</text></g>
+      <text x="14" y="412" font-family="'Jost Variable', Futura, sans-serif" font-size="18" fill="#5A4334">Junek’s gap to the leader</text>
+      </svg>
+      </div>
+    </section>
+    <section class="cols three tall">
+      <div>
+        <h2>Fifth place, a shelf of prizes</h2>
+        <p>The results say fifth. The Sicilians evidently saw it differently. Countess Giovanna Albarese gave Eliška Junková a special prize on the day, the silver bowl at the back.</p>
+        <p>The cup in front came from the tourist office of Palermo and Monreale. Its label says Targa Florio but gives no year.</p>
+        <p>And then there is Trajan’s Column, probably also from the Targa. Not every racing driver gets a Roman emperor to dust.</p>
+        <p class="small">Seen at the exhibition <span lang="cs">Vavříny s vůní benzínu</span> (Laurels with a Whiff of Petrol), National Technical Museum, Prague, October 2021. Prizes lent by Ladislav Samohýl.</p>
+      </div>
+      <figure>
+        <Image src={cups} {...third} alt="Tarnished silver two-handled cup in a display case, with a second silver bowl on a stand behind it" />
+        <figcaption>Front: Palermo and Monreale tourist office. Back: Countess Albarese’s prize, 6 May 1928.</figcaption>
+      </figure>
+      <figure>
+        <Image src={column} {...third} alt="Small dark red model of Trajan’s Column with a bronze figure on top, in a display case" />
+        <figcaption>Trajan’s Column, probably won at the Targa Florio.</figcaption>
+      </figure>
+    </section>
+    <section class="race-sources">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.goldenera.fi/gp2804.htm">The Golden Era of Grand Prix Racing: Targa Florio 1928</a>. Lap times, positions, heights and the number of corners.</li>
+        <li><a href="https://www.goldenera.fi/gp1902.htm">The Golden Era of Grand Prix Racing: Targa Florio 1919</a>. The same course, described in its first year.</li>
+        <li>National Technical Museum, Prague: labels beside the prizes, read on site.</li>
+      </ul>
+    </section>
+  </div>
+</Base>

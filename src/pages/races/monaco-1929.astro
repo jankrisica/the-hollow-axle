@@ -1,0 +1,95 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import '../../styles/races.css';
+import { getArticles } from '../../site';
+import finish from '../../assets/races/monaco-finish.jpg';
+import number12 from '../../assets/races/monaco-number-12.jpg';
+const story = (await getArticles()).find((a) => a.id === 'the-green-one');
+const leaders = ['w', 'w', 'c', 'w', 'c', 'w', 'w', 'w', 'w', 'w'];
+// Photos in assets/races/pending/ have no known source yet. That folder is not in git,
+// so they show on this computer only. Once a photo is cleared, move it up to assets/races/
+// and fill in its credit here.
+const files = import.meta.glob<{ default: ImageMetadata }>('../../assets/races/**/monaco-*.jpg', { eager: true });
+const photo = (name: string) => Object.entries(files).find(([path]) => path.endsWith(`/${name}.jpg`))?.[1].default;
+const station = photo('monaco-station');
+const lap30 = photo('monaco-lap-30');
+const half = { widths: [400, 720, 1000], sizes: '(min-width: 60rem) 34rem, 100vw' };
+---
+<Base title="Monaco 1929" description="A hundred laps round the harbour: the map of the first Monaco Grand Prix and who led it, every tenth lap." image="/og-monaco-1929.jpg" theme="monaco">
+  <div class="poster">
+    <div class="poster-title">
+      <p>14 April 1929</p>
+      <h1>Monaco</h1>
+      <p class="big">A hundred laps between kerbstones, tram tracks and the harbour. The first Grand Prix here, and a Bugatti won it.</p>
+    </div>
+      <svg role="img" aria-label="Map of the 1929 circuit around the harbour: Sainte Dévote, Casino, station hairpin, tunnel, chicane, Tabac and the Gasometer hairpin" viewBox="0 0 700 840">
+      <g transform="translate(40 60) scale(.58)">
+      <g fill="#CF4A2C"><path d="M200 -104 L420 -104 L-69 440 Z"/><path d="M560 -104 L700 -104 L440 400 L200 500 Z"/></g>
+      <path d="M655 357 L588 225 L745 0 L890 5 L870 239 L762 402 L421 530 L102 590 L60 560 L382 493 L598 425 Z" fill="#8C1F15"/>
+      <path d="M588 225 L745 0 L800 205 L725 310 L720 420 L655 357 Z" fill="#E4703A"/>
+      <path d="M598 425 L655 357 L720 420 L554 503 L421 530 L470 455 Z" fill="#A9291B"/>
+      <path d="M935 -104 L930 30 L900 190 L825 380 L720 465 L560 530 L250 595 L125 615 L105 660 L196 1100 L196 1345 L1140 1345 L1140 -104 Z" fill="#14507A"/>
+      <path d="M1140 420 L330 1345 L700 1345 L1140 760 Z" fill="#1E6A96"/>
+      <path d="M1140 900 L860 1345 L1140 1345 Z" fill="#0E3A5E"/>
+      <g fill="#FFF3DA"><path d="M520 850 L520 700 L600 850 Z"/><path d="M508 850 L508 740 L450 850 Z"/><path d="M440 866 H612 L590 892 H464 Z"/><path d="M860 1090 L860 980 L918 1090 Z"/><path d="M850 1090 L850 1010 L808 1090 Z"/><path d="M800 1102 H926 L910 1122 H818 Z"/></g>
+      <path d="M2 760 L5 668 L18 620 Q22 560 55 559 L166 545 L332 503 L382 493 L473 451 L548 437 L598 425 L640 391 L655 357 L651 321 L621 272 L588 233 L586 215 L602 184 L737 3 Q752 -8 777 23 L785 68 L812 112 Q838 128 838 102 L799 59 Q790 30 833 19 L880 3 Q904 2 897 103 L871 239 L832 321 L762 402 L668 456 L554 503 L421 530 L406 556 L243 569 L102 590 Q72 605 70 665 L165 1105 Q172 1165 125 1165 Q92 1162 80 1115 L5 837 Z" fill="none" stroke="#FFF3DA" stroke-width="22" stroke-linejoin="round"/>
+      <circle cx="2" cy="770" r="38" fill="#0B6B4F" stroke="#FFF3DA" stroke-width="7"/>
+      <text x="2" y="784" text-anchor="middle" font-family="'Jost Variable', Futura, sans-serif" font-size="40" font-weight="700" fill="#FFF3DA">12</text>
+      <g font-family="'Jost Variable', Futura, sans-serif" font-size="33" font-weight="600" fill="#FFF3DA"><text x="-44" y="520">Ste Dévote</text><text x="560" y="330" text-anchor="end">Casino</text><text x="712" y="176" text-anchor="middle" font-size="31" fill="#2A0E08">Station</text><text x="712" y="210" text-anchor="middle" font-size="31" fill="#2A0E08">hairpin</text><text x="932" y="240">Tunnel</text><text x="425" y="614">Chicane</text><text x="146" y="684">Tabac</text><text x="226" y="1160">Gasometer</text></g>
+      </g>
+      </svg>
+  </div>
+  <div class="race">
+    <section class="cols">
+      <figure>
+        <Image src={finish} {...half} alt="Bugatti number 12 about to cross the painted finish line beside the tram tracks, while an official holds the flag and a man waves his hat" />
+        <figcaption>“Williams” at the finish, 14 April 1929. Photo: <a href="https://commons.wikimedia.org/wiki/File:William_Grover-Williams_at_the_1929_Monaco_Grand_Prix.jpg">Agence Meurisse, gallica.bnf.fr / BnF</a>, public domain, cropped and retouched.</figcaption>
+      </figure>
+      <div>
+        <h2>One hat in the air</h2>
+        <p>This is what winning the first Monaco Grand Prix looked like: a painted line, a flag, a handful of men on the kerb and one hat in the air. The tram tracks run straight through the finish.</p>
+        <p>He had been at it for almost four hours. The next car, Georges Bouriano’s Bugatti, was 1 min 17.8 s behind.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Who led, every tenth lap</h2>
+      <div class="leaders" role="img" aria-label="Leader at laps 10 and 20 Williams, 30 Caracciola, 40 Williams, 50 Caracciola, 60 to 100 Williams">
+        {leaders.map((l, i) => <span><i class={l} />{(i + 1) * 10}</span>)}
+      </div>
+      <p class="key"><span><i class="w" />“Williams”, Bugatti Type 35B</span><span><i class="c" />Caracciola, Mercedes-Benz SSK</span></p>
+    </section>
+    {lap30 && <section class="cols">
+      <figure>
+        <Image src={lap30} {...half} alt="A Bugatti rounding a corner at the Casino under a scoreboard that reads 30me tour, 34, 12, 18, with a pale car following" />
+        <figcaption>By the Casino, with lap 30 on the board. Photographer not known.</figcaption>
+      </figure>
+      <div>
+        <h2>The board agrees</h2>
+        <p>Lap 30: number 34 first, 12 second, 18 third. That is Caracciola’s Mercedes ahead of “Williams” and Bouriano, one of only two times the chart above changes colour.</p>
+        <p>The Bugatti in front is number 12 or number 18. The front wheel is hiding the answer.</p>
+      </div>
+    </section>}
+    <section class="cols">
+      <figure>
+        <Image src={number12} {...half} alt="“Williams” in a cloth cap at the wheel of Bugatti number 12, other cars and mechanics behind him" />
+        <figcaption>“Williams” in number 12. Behind it is number 22, de Rovin’s Delage. Photographer not known.</figcaption>
+      </figure>
+      <div>
+        <p class="big">Number 12 was green, not blue, and it still exists. Nobody has ever restored it, which may be the second best thing that happened to it. {story && <a href={`/articles/${story.id}/`}>Read about chassis 4914</a>}</p>
+        <p>100 laps of 3.18 km, 318 km in all. “Williams” won in 3 h 56 min 11 s. The map follows the real streets, simplified around the harbour.</p>
+      </div>
+    </section>
+    {station && <figure style="max-width:34rem">
+      <Image src={station} {...half} alt="Bugatti number 12 seen from the side in the station hairpin, with two cars coming down the hill behind it" />
+      <figcaption>Number 12 in the station hairpin, two cars coming down the hill after it. Photographer not known.</figcaption>
+    </figure>}
+    <section class="race-sources">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.goldenera.fi/gp2902.htm">The Golden Era of Grand Prix Racing: Monaco 1929</a>. Distance, times, starting numbers and the leaders.</li>
+        <li><a href="https://github.com/bacinger/f1-circuits">f1-circuits by Tomislav Bacinger</a>. The track outline my drawing is based on.</li>
+      </ul>
+    </section>
+  </div>
+</Base>

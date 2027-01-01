@@ -1,6 +1,6 @@
 ---
 title: Three colours and a brush
-summary: How the racing cars are said to have been painted while they were being put together, and why polished wheels may be a later idea.
+summary: "A former employee remembered how the racing cars were painted: by brush, from three pots, while they were still being put together."
 section: Workshop
 types:
 - '35'
@@ -8,6 +8,11 @@ types:
 updated: 2026-12-30
 order: 8
 draft: true
+image:
+  src: ../../assets/ntm-35-wheel.jpg
+  alt: 'Cast aluminium wheel with eight flat spokes, dull and marked with age'
+  credit: 'Own photo, National Technical Museum, Prague'
+  lead: false
 evidence:
 - claim: Grey for hidden parts, black for crossmembers, body colour on the dumb irons
   level: hearsay
@@ -26,7 +31,9 @@ sources:
   url: https://www.classicdriver.com/en/car/bugatti/type-37/1926/1068037
 ---
 
-A man who had worked at the factory remembered it like this: the racing cars were not painted when they were finished. They were painted as they grew, by brush, from three pots.
+Everyone knows that a racing Bugatti is blue. According to a man who used to work at the factory, a good part of it was grey, and nobody was meant to know.
+
+As he remembered it, the cars were not painted when they were finished. They were painted as they came together, with a brush, out of three pots.
 
 <ul class="swatches">
 <li><span style="background:#8b9092"></span><strong>Grey</strong> Everything out of sight, chassis rails included</li>
@@ -34,16 +41,18 @@ A man who had worked at the factory remembered it like this: the racing cars wer
 <li><span style="background:#4f93c4"></span><strong>Body colour</strong> The dumb irons, where they stick out at the front</li>
 </ul>
 
-The swatches show the scheme only. They are not matched to original paint.
+(The swatches only show which colour went where. I have not matched them to any real paint.)
 
-The logic is easy to follow. Body colour went where people could see it, and nobody spent it on the parts they could not.
+It is a very sensible system. The good blue went on the parts that people would see, and the rest got whatever was in the grey pot. It is also a little disappointing, if you have just spent a winter painting the inside of a chassis rail in perfect French blue.
 
-## About those shiny wheels
+## The shiny wheels
 
-Most restored Type 35s have polished spokes on their cast aluminium wheels. The same article says the wheels left Molsheim with the rough surface the sand mould gave them.
+<figure class="wide"><img src="/figures/ntm-35-wheel.jpg" alt="Cast aluminium wheel with eight flat spokes, dull and marked with age" width="1024" height="738"><figcaption>A wheel on a Type 35 of 1925. Nobody has polished this one lately. <span class="credit">Own photo, National Technical Museum, Prague.</span></figcaption></figure>
 
-## What we do not know
+The same article has bad news about the wheels. Nearly every restored Type 35 has polished spokes, and very smart they look. But the wheels are said to have left Molsheim with the rough skin that the sand mould had given them, and nobody there seems to have felt that anything was missing.
 
-The account is about racing cars. Whether the customer’s Type 37 was painted the same way is open. One early car, chassis 37103, is described as having had very light blue on its front axle too. The recollection says nothing about axles, so the two do not contradict each other, but they do not confirm each other either.
+## How much of this to believe
 
-If you have an unrestored chassis rail with old paint on it, please resist the urge to clean it.
+It is one man's memory, retold in a magazine, and it is about the racing cars. Whether a customer's Type 37 was done the same way I don't know. One early example, chassis 37103, is described as having very light blue on its front axle as well. The man with the three pots said nothing about axles, so the two stories do not quarrel, but they do not help each other either.
+
+What would help is an unrestored frame rail with the old paint still on it. If you happen to have one, please put the cleaning rag down and write to me.

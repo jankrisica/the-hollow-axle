@@ -1,0 +1,13 @@
+/* Workshop articles: a drawing sheet. Ink lines on warm paper, blue for centre lines and links. */
+.workshop{--ink:#1d2a33;--paper:#e9e3d3;--soft:#46535c;--line:#a79f8b;--blue:#1f5f8b;--sky:#1f5f8b}
+.workshop .top{background:var(--paper);border-bottom:3px solid var(--ink)}
+.workshop .top .brand,.workshop .top nav a{color:var(--ink)}
+.workshop .top .descriptor,.workshop .types>span{color:var(--soft)}
+.workshop .page>h1{font-weight:600;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;letter-spacing:-.01em}
+.workshop .prose figure img{border:1px solid var(--ink)}
+.workshop .page>section{border-top:1px solid var(--ink);margin-top:3rem}
+.workshop .page>section h2{margin-top:1.25rem}
+.drawing{overflow-x:auto;margin-block:0 2.5rem}
+.drawing svg{display:block;width:100%;min-width:47.5rem;height:auto}
+@media(min-width:70rem){.workshop .page>h1{margin-inline:-9rem}.workshop .lede{margin-inline:-9rem;max-width:46rem}}
+.workshop .prose img[src$=".svg"]{mix-blend-mode:multiply} /* white sketches take the paper colour */

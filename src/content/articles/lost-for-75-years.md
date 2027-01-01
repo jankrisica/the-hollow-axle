@@ -1,6 +1,6 @@
 ---
 title: Lost for 75 years
-summary: Chassis 4959 came within two minutes of winning the 1930 Targa Florio. Then it was sold, raced badly, and vanished.
+summary: "Chassis 4959 lost the 1930 Targa Florio by less than two minutes. Then it was sold, had a wretched autumn, and dropped out of sight until 2006."
 section: Cars
 types: ['35']
 updated: 2026-12-31
@@ -15,7 +15,7 @@ image:
 evidence:
 - claim: 4959 is the car Louis Chiron drove to second place on 4 May 1930
   level: probable
-  why: The Revs Institute, which has the car, says so. We have not seen the factory record.
+  why: The Revs Institute, which has the car, says so. I have not seen the factory record.
 - claim: Chiron was leading when he hit the wall
   level: probable
   why: Motor Sport said so a month after the race. The Revs Institute has him second from lap two to the finish.
@@ -31,7 +31,7 @@ sources:
   note: The car's history and present condition.
 - title: 'Motor Sport, June 1930: Italy regains the Targa Florio'
   url: https://www.motorsportmagazine.com/archive/article/june-1930/6/italy-regains-the-targa-florio/
-  note: The race as reported at the time. Only the opening is free to read. We used a short excerpt for the last lap.
+  note: The race as reported at the time. Only the opening is free to read. I used a short excerpt for the last lap.
 - title: 'The Golden Era of Grand Prix Racing: XXI Targa Florio'
   url: https://www.goldenera.fi/gp3003.htm
   note: The gap before the last lap, the broken wheels and the sick mechanic.
@@ -40,34 +40,18 @@ sources:
   note: Results and winning margin.
 ---
 
-With one lap to go, Louis Chiron was 23 seconds behind. He had driven more than 400 km of Sicilian mountain road, and one more circuit of 108 km remained. Beside him sat a mechanic who was by then very ill.
+Going into the last lap of the 1930 Targa Florio, Louis Chiron had more than 400 kilometres of Sicilian mountain road behind him and another 108 to go. The mechanic beside him was by now very ill. They were 23 seconds down on an Alfa Romeo, and since Bugatti had won this race five years running, second was not the place he had been sent to fetch.
 
-Bugatti had won the last five Targa Florios. The man in front, Achille Varzi, was in an Alfa Romeo.
+The Alfa was Achille Varzi's, and it was in no better shape than Chiron's mechanic. It had already thrown away its only spare wheel, and the fuel tank leaked, so Varzi's own man was topping it up from a can as they went. Some of the petrol found the hot exhaust and the back of the car caught fire. Varzi kept driving. The mechanic put it out with a seat cushion.
 
-## The last lap
+According to *Motor Sport*, all this was enough to give Chiron the lead, and he might have kept it if he had not slid into a retaining wall on the way down from Polizzi and broken both wheels on one side. The two of them changed the wheels and set off again. Varzi won, after nearly seven hours, by 1 minute and 49 seconds.
 
-Varzi's car was coming apart. It had already thrown off its only spare wheel, and the fuel tank was leaking. His mechanic poured petrol in from a can while they drove, some of it reached the hot exhaust, and the back of the car caught fire. Varzi did not stop. The mechanic beat the flames out with a seat cushion.
+## The second owner
 
-*Motor Sport* reported that all this put Chiron in front. It did not last. On the way down from Polizzi his Bugatti slid into a retaining wall and broke both wheels on one side.
+That seems to have been the car's whole career with the factory: one race, one wall. About six weeks later it went to Charles Weymann in Paris for 92,000 francs, and by August it was registered to Raoul Arthez in Pau, at the foot of the Pyrenees. He put it down for three races that autumn. It broke down in two of them and never made the start of the third.
 
-He and the mechanic changed them and carried on. After almost seven hours, Varzi won by 1 minute and 49 seconds.
+And there the story stops for 75 years. I would like to tell you about a locked barn and a suspicious farmer, but I have no idea where it was. All the museum says is that it came to light in 2006, in the same part of France, partly taken apart but with the big pieces still together. Who found it, and whether anything was replaced afterwards, I have not been able to learn either.
 
-## Second-hand
+## The car today
 
-It seems to have been the car's only race for the factory. About six weeks later Charles Weymann of Paris bought it for 92,000 francs. By August it was registered to Raoul Arthez in Pau, at the foot of the Pyrenees.
-
-Arthez entered it for three races that autumn. It retired from two and did not start the third.
-
-After that the trail goes cold.
-
-## Pau, 2006
-
-The car had not gone far. It turned up in the same region in 2006, partly taken to pieces, with its major components still together.
-
-Today it is at the Revs Institute in Naples, Florida. The museum says two other cars from the 1930 team survive, but that only this one is still in the condition in which it raced.
-
-You can see what they mean. The tail is stained and scarred. Along the frame there is still blue paint, in patches, over something older. The bonnet looks fresher than the rest, so we would not call the whole car untouched.
-
-## What we do not know
-
-Who found it, and where it stood for those 75 years. Whether anything was replaced after 2006.
+It lives at the Revs Institute in Naples, Florida. Two other cars from the 1930 team survive, but the museum says this is the only one still in the condition it raced in, and it is easy to see why they are proud of it. The tail is stained and scratched, and along the frame there are patches of blue over something older. The bonnet looks rather fresher than its surroundings, so I would stop short of calling the whole car untouched. Most of us would be glad to look that good at the same age.

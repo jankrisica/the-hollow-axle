@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import List from '../../layouts/List.astro';
+import '../../styles/races.css';
+import { getArticles } from '../../site';
+const articles = (await getArticles()).filter((a) => a.data.section === 'Races');
+---
+<Base title="Races" description="Prewar Grands Prix as posters: the road, the order and the odd details.">
+  <div class="page">
+    <h1>Races</h1>
+    <p class="lede">One page for each race, in its own colours.</p>
+    <ul class="race-cards">
+      <li><a class="targa" href="/races/targa-florio-1928/"><b>Targa Florio</b><span>1928</span></a><p>Five laps of 108 km through the mountains of Sicily, with a map, the heights and a time sheet somebody gave up on.</p></li>
+      <li><a class="monaco" href="/races/monaco-1929/"><b>Monaco</b><span>1929</span></a><p>The first one, a hundred times round the harbour. Number 12 was green.</p></li>
+    </ul>
+    {articles.length > 0 && <><h2>Stories</h2><List articles={articles} /></>}
+  </div>
+</Base>

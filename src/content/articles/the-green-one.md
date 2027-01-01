@@ -1,6 +1,6 @@
 ---
 title: The green one under the blue
-summary: Chassis 4914 won the first Monaco Grand Prix and was never restored. Its colours are still there, one on top of another.
+summary: "The car that won the first Monaco Grand Prix has never been restored, and nobody can agree on what colour it has been."
 section: Cars
 types:
 - '35'
@@ -33,13 +33,9 @@ sources:
   note: In German. Used here through a Czech translation.
 ---
 
-On 14 April 1929 William Grover-Williams won the first Monaco Grand Prix in a Type 35B. Bugattis raced in French blue. His was green, for Britain.
+The Bugatti that won the first Monaco Grand Prix, on 14 April 1929, was the wrong colour. Bugattis were French and raced in blue. William Grover-Williams had his painted green, for Britain.
 
-The car still exists. It is chassis 4914, and it has never been restored. Where the blue on top has chipped, you can see what is underneath.
-
-## How many colours?
-
-Everyone agrees on the green. After that, it depends on whom you ask.
+The car is chassis 4914, a Type 35B, and it has never been restored. It is blue again now, but the blue has chipped over the years, and where it has chipped you can see what is underneath. You would think that this settles the matter of its colours. It has done the opposite.
 
 | Account | From the oldest to the newest |
 | --- | --- |
@@ -47,14 +43,10 @@ Everyone agrees on the green. After that, it depends on whom you ask.
 | Julius Kruta | Green, blue, white, red, blue |
 | Friedhelm Loh, the owner | Green, red, blue |
 
-The *Bugatti revue* can put names to its coats: the second blue belongs to René Dreyfus and the red to Aristide Lumachi of Marseille, who bought the car in 1932. The table follows that history of owners. The white appears only in Kruta’s account.
+Everybody finds the green, and after that it is every man for himself. I lean towards the *Bugatti revue*, because it can say whose paint is whose: the second blue belongs to René Dreyfus, and the red to Aristide Lumachi of Marseille, who bought the car in 1932. The white turns up only in Julius Kruta's version. Ten minutes with a magnifying glass would probably clear it up, though I would ask permission before starting.
 
-A careful look at one chip under magnification would settle it. Please ask first.
+## The man who kept it
 
-## The man who said no
+That there is anything left to argue about is thanks to Edmond Escudier. He got the car in 1954 and kept it for more than fifty years, and it was only later that he found out what it had won. The Schlumpf brothers, who were then collecting Bugattis the way other people collect stamps, wanted it badly. Fritz Schlumpf is said to have offered him a blank cheque. Escudier kept the car, and, more remarkably, he also kept his hands off it.
 
-Edmond Escudier acquired the car in 1954 and kept it for more than fifty years. He learned only later what it had won. The Schlumpf brothers, who were buying Bugattis by the dozen, wanted it, and Fritz Schlumpf is said to have offered a blank cheque. Escudier kept the car, and kept it as it was.
-
-That is why the paint is still there. A restoration would have made it beautiful and told us nothing.
-
-Today 4914 is in the Loh Collection at the Nationales Automuseum in Dietzhölztal, Germany.
+Had he been a tidier man, 4914 would be a very handsome blue Bugatti today and we would know nothing about the green. It now stands in the Loh Collection at the Nationales Automuseum in Dietzhölztal, Germany, chips and all.

@@ -1,0 +1,61 @@
+/* Race pages. Logo, font and menu stay; each race brings its own colours. */
+.targa{--ink:#2a1712;--paper:#f6e9cc;--soft:#5a4334;--line:#b59a78;--blue:#2a1712;--sky:#2a1712;--poster:#f0b93a;--head:#a5351f;--bar:#2a1712}
+.monaco{--ink:#fff3da;--paper:#0e2a47;--soft:#c9d6e2;--line:#3e5f7e;--blue:#fff3da;--sky:#ffd27a;--poster:#b8301f;--head:#ffd27a;--bar:#fff3da}
+body.targa,body.monaco{background:var(--paper)}
+.targa .top,.monaco .top{background:var(--poster)}
+.targa .top .brand,.targa .top nav a,.monaco .top .brand,.monaco .top nav a{color:var(--bar)}
+.targa .top .types>span,.monaco .top .types>span{color:inherit}
+.targa .skip:focus,.monaco .skip:focus{z-index:2}
+.targa a:hover{color:#a5351f}.monaco a:hover{color:#f3b04a}
+.poster{background:var(--poster)}
+.poster svg{display:block;width:100%;height:auto}
+.poster h1{font-weight:700;line-height:.9;letter-spacing:-.01em;text-transform:uppercase}
+.poster-title p{margin:0;font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1;font-weight:500}
+.targa .poster-title{position:relative;z-index:1;padding:1.25rem var(--pad) 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.5rem 2rem}
+.targa .poster h1{color:var(--head);font-size:clamp(2.9rem,10.4vw,11rem)}
+.targa .profile{margin-top:-13.3vw}
+.monaco .poster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));align-items:end}
+.monaco .poster-title{padding:2rem var(--pad) 3rem;display:grid;gap:1.4rem}
+.monaco .poster-title p:first-child{color:var(--head)}
+.monaco .poster h1{font-size:clamp(3.75rem,8.4vw,8rem)}
+.race .big,.monaco .poster-title .big{font-size:clamp(1.375rem,2.2vw,1.6875rem);line-height:1.4;font-weight:400;max-width:30rem}
+.band{margin:0}
+.band img{display:block;width:100%;min-height:15rem;max-height:80vh;object-fit:cover}
+.race,.band figcaption{max-width:72.5rem;margin:0 auto;padding-inline:var(--pad)}
+.race{padding-block:3.5rem 4.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:3.5rem}
+.race h2{margin:0 0 1.25rem;font-weight:700;font-size:clamp(1.9rem,3.4vw,2.625rem);line-height:1.1;color:var(--head)}
+.race p{margin:0 0 1.15rem}.race p:last-child{margin-bottom:0}
+.race figure{margin:0}
+.race figcaption,.band figcaption,.race .small{font-size:1.0625rem;line-height:1.4;color:var(--soft)}
+.race figcaption,.band figcaption{padding-top:.8rem}
+.race figure img{display:block;width:100%;height:auto;box-shadow:0 1px 3px rgba(42,23,18,.2),0 8px 22px rgba(42,23,18,.18)}
+.race div>figure:last-child{margin-top:1.5rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:2rem 2.5rem;align-items:start}
+.race .three{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.75rem 1.5rem}
+.race .three>figure:last-child{margin-top:0}
+.three img{aspect-ratio:3/2;object-fit:cover}.tall img{aspect-ratio:3/4}
+.scroll{overflow-x:auto}.scroll svg{display:block;width:100%;min-width:47.5rem;height:auto}
+.leaders{display:flex;gap:3px}
+.leaders span{flex:1;text-align:center;font-size:1.0625rem;color:var(--soft)}
+.leaders i{display:block;height:5.75rem;margin-bottom:.4rem}
+.race i.w{background:#128562}.race i.c{background:#e9e4d8}
+.race .key{margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem 2.25rem}
+.key span{display:flex;align-items:center;gap:.75rem}.key i{width:1.4rem;height:1.4rem}
+.race-sources{border-top:2px solid var(--line);padding-top:1.25rem;font-size:1.0625rem;color:var(--soft)}
+.race .race-sources h2{font-size:1.4375rem;margin-bottom:.6rem}
+.race-sources ul{margin:0;padding-left:1.2rem;display:grid;gap:.4rem}
+.race-cards{list-style:none;margin:2.25rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:2rem}
+.race-cards a{display:flex;flex-direction:column;justify-content:space-between;min-height:13rem;padding:1.25rem;background:var(--poster);color:var(--bar);text-decoration:none}
+.race-cards b{font-size:2.5rem;line-height:.95;font-weight:700;text-transform:uppercase}
+.race-cards .targa b{color:var(--head)}.race-cards .monaco b{color:var(--bar)}
+.race-cards span{font-size:1.75rem;line-height:1;font-weight:500}
+.race-cards a:hover b{text-decoration:underline;text-decoration-thickness:3px}
+.race-cards p{margin:.75rem 0 0}
+.targa .top{position:relative;z-index:2}
+@media(max-width:34rem){
+.targa .profile{margin-top:-25vw}
+.profile text{font-size:38px}
+.profile text[font-weight="500"]{display:none} /* the map below gives the heights */
+.profile .edge{transform:translate(-58px,-22px)}
+.monaco .poster svg g[font-size="33"]{font-size:42px}
+}

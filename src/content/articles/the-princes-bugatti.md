@@ -1,6 +1,6 @@
 ---
 title: The prince's Bugatti and the race nobody mentioned
-summary: Chassis 4791 belonged to a Swedish prince. For decades that was its claim to fame. Now it is also said to be the first supercharged Bugatti ever to win.
+summary: "Chassis 4791 was famous for a Swedish prince who kept it for a year. Now it is also said to have won the first race for the supercharged Bugattis."
 section: Cars
 types: ['35']
 updated: 2026-12-31
@@ -15,7 +15,7 @@ evidence:
   why: Motor Sport wrote so the same year. Bonhams says the same.
 - claim: Dubonnet's car was 4791
   level: hearsay
-  why: Stated by the dealer who sold the car. We have not seen the evidence. The car's published history in 2023 did not include it.
+  why: Stated by the dealer who sold the car. I have not seen the evidence. The car's published history in 2023 did not include it.
 - claim: 4791 was delivered to the Bugatti showroom in Paris on 10 July 1926
   level: probable
   why: The dealer and a Swedish article give the same date.
@@ -67,31 +67,21 @@ sources:
   note: The race of 1947 and the engine used in it.
 ---
 
-In July 1937 a blue Bugatti arrived in Sweden. Its new owner was 25 years old and liked to race. According to one story he did it under a false name, Monsieur Adrian, because his real one was Prince Bertil.
+In July 1937 a blue Bugatti arrived in Sweden for a young man of 25 who liked to race. He is said to have done it under the name of Monsieur Adrian, because his real one, Prince Bertil, would have looked odd on an entry list.
 
-He kept the car for about a year. It has been called the prince's Bugatti ever since.
-
-Its chassis number is 4791, and it may have a better story than the prince.
+He kept the car for about a year. That was enough, and chassis 4791 has been the prince's Bugatti ever since. Lately, though, it has been offered a second and rather better claim to fame.
 
 ## Strasbourg, 30 May 1926
 
-The Grand Prix d'Alsace was a race for small cars, up to 1100 cc. Bugatti sent three. They had tiny eight-cylinder engines and something no Bugatti had raced with before: a supercharger.
+The Grand Prix d'Alsace was a race for small cars, up to 1100 cc. Bugatti sent three of them, with tiny eight-cylinder engines and something that no Bugatti had raced with before, a supercharger. They finished first, second and third. It has to be said that the only opposition was a pair of Sima-Violets.
 
-André Dubonnet, whose family made the aperitif, won after more than four hours and 462 kilometres. The other two Bugattis came second and third. The only opposition was a pair of Sima-Violets.
+The winner, after 462 kilometres and more than four hours, was André Dubonnet, of the family that made the aperitif. His team-mates had narrow single-seaters. His own car looked like an ordinary Type 35, and in [a press photograph taken after the race](https://gallica.bnf.fr/ark:/12148/btv1b53163278m) he is sitting on the side of it. High up on the right of the bonnet there is a round hole. Anyone who has read [what I wrote about bonnets](/articles/with-the-bonnet-shut/) will know what that is for, and this must be one of the very first.
 
-Two of the Bugattis were narrow single-seaters. Dubonnet had the third, which looked like an ordinary Type 35.
-
-[A press photograph](https://gallica.bnf.fr/ark:/12148/btv1b53163278m) shows him sitting on its side after the race. High on the right of the bonnet is a round hole. If you have read [our guide to the bonnet](/articles/with-the-bonnet-shut/), you know what it means. This must be one of the very first.
-
-## So where did the car go?
-
-In June 2026 the British dealer William I'Anson published a film about 4791. It says that this is Dubonnet's car.
+In June 2026 the British dealer William I'Anson released a film about 4791, in which he says that it is Dubonnet's car.
 
 <figure class="wide film"><a href="https://www.youtube.com/watch?v=YZJljwJVi-I" data-video="YZJljwJVi-I"><b>Play the film</b><span>100 Years Later: The Remarkable Story of This Bugatti Type 35</span></a><figcaption>By William I'Anson Ltd, who sold the car. Loads from YouTube when you press play.</figcaption></figure>
 
-Three years earlier the same dealer had offered the same car. That advertisement said its history was known except for the first six years. It did not mention Alsace.
-
-## Two versions
+It may well be. But the same dealer had advertised the same car three years earlier, and that time he wrote that its history was known except for the first six years. Alsace did not come up.
 
 | | Told in 2023 | Told in 2026 |
 | --- | --- | --- |
@@ -99,24 +89,20 @@ Three years earlier the same dealer had offered the same car. That advertisement
 | First race | Spa, July 1934 | Strasbourg, 30 May 1926 |
 | Early years | Unknown, or with Jean Bugatti | Works car, then back to the factory |
 
-A car built on 14 June cannot win a race on 30 May. One of the two dates has to give.
+## A matter of two weeks
 
-There is a way to save both. The factory could have raced the car in May, taken out the small engine, fitted a normal two-litre one and entered it in the books in June as finished. On 10 July it went to the showroom in Paris, priced at 84,000 francs. Bugatti would hardly be the first maker to sell a used racing car as new.
+A car finished on 14 June cannot have won a race on 30 May, so one of the dates has to give, or else somebody has to be clever. Here is the clever version. The factory races the car in May, takes the little engine out, puts a normal two-litre in, and writes it into the books in June as a new car. On 10 July it goes to the Paris showroom with a price of 84,000 francs. Bugatti would hardly have been the only maker ever to sell a used racing car as a new one.
 
-That is possible. It is not proof.
+I rather like that theory. I also notice that I have no evidence for it.
 
-## A busy life
+## What happened next
 
-After the prince the car passed from hand to hand. Gustaf Nobelius raced it on an airfield in the snow in February 1947, with the engine made smaller to fit the rules. He is also the one said to have given it a supercharger. Later it even had a Wolseley engine.
+After the prince it had the sort of life that old racing cars had before they became valuable. Gustaf Nobelius raced it on a snow-covered airfield in February 1947, with the engine made smaller to suit the rules, and he is also said to have given it a supercharger. At one point it had a Wolseley engine. In 1966 Per Larsson of Stockholm found it in a poor state, restored it, took it along when he moved to France, and kept it until 2013.
 
-Per Larsson of Stockholm found it in 1966 in poor condition. He restored it, took it with him to France and kept it until 2013.
+By 2023 it was running on a new engine from Pur Sang in Argentina, with the old two-litre beside it in a case. Since then it has been put back to the way it was in 1926, and the dealer says that the body, the gearbox, both axles and the engine are the original ones.
 
-By 2023 it was running on a new engine from Pur Sang in Argentina, and the old two-litre stood beside it in a case. Since then it has been put back to the way it was in 1926. The dealer says that the body, gearbox, both axles and the engine are original.
+## How to find out
 
-## What would convince us
+There are four press photographs of the winning car, and they are wonderfully sharp. These bodies were made by hand, so no two have their louvres and screws in quite the same places. Put the photographs next to 4791 and count. If everything lines up, I will happily rewrite this page. The dealer does mention details that can be seen in old pictures, and I would love to see them printed side by side.
 
-Four press photographs of the winning car exist, and they are very sharp. Bodies were made by hand, so every row of louvres and every line of screws is a little different. If the panels on 4791 match, that would be hard to argue with. The dealer mentions details that can be seen in old photographs. We would love to see them side by side.
-
-The factory's own papers would do it too.
-
-Until then 4791 is certainly the prince's Bugatti. It may also be the car that started the whole supercharged story. We hope it is.
+For now it is certainly the prince's Bugatti, and it may be a good deal more than that. I hope it is. It would be a pity to have to go back to the prince.

@@ -1,6 +1,6 @@
 ---
 title: Cut on the bias
-summary: The long side members of a Bugatti frame came out of steelworks presses, laid out on the sheet the way a dressmaker lays out silk.
+summary: "Bugatti's frame rails were not beaten out in Molsheim. They came from a steelworks, and they were cut the way a dressmaker cuts silk."
 section: Workshop
 types:
 - '35'
@@ -38,32 +38,24 @@ sources:
   note: On bending steel diagonally to the grain.
 ---
 
-It is tempting to picture a Bugatti chassis rail being beaten out by hand in Molsheim, by a man with forearms like a front axle. The editor of the *Bugatti Bulletin* tells a less romantic story. The rails, or longerons, were ordered from outside steelworks and formed on very large presses.
+I would love to report that the frame rails of a Type 35 were hammered out by hand in Molsheim, by a man with forearms like a front axle. The editor of the *Bugatti Bulletin* says that they were ordered from outside steelworks and formed on very large presses. So much for the forearms.
 
-## A long part on a short sheet
+The story gets better after that, though. Each rail began as a flat piece of steel, long and awkward, and the sheets it had to be cut from were not really long enough. So the works laid it across the sheet from corner to corner.
 
-A Type 35 frame rests on two deep, tapering side members. Before pressing, each of them was a flat blank, and an awkwardly long one. To make it fit, the works placed it corner to corner on the steel sheet.
+This had a second advantage, and it may have been the more important one. Sheet steel gets a grain from rolling, a little as wood has one. Fold it along the grain and the outside of the bend may crack. Fold it at an angle and it is much better behaved, and a rail lying diagonally is at an angle to the grain all the way along. Dressmakers do the same thing with silk and call it cutting on the bias. They do it so that the dress will hang nicely. Here the point was to turn the edges over by ninety degrees without splitting them.
 
-That solved a second problem as well. Rolling gives sheet steel a grain, a little like wood. Fold the sheet along the grain and the outside of the bend may crack. Fold it across, or at an angle, and it behaves much better. A blank lying diagonally is folded at an angle to the grain along its whole length.
+## A famous curve
 
-Dressmakers call this cutting on the bias. They do it so the cloth drapes well. Here it was done so that the edges could be turned through ninety degrees without splitting.
+The rail of the Type 35 is much admired for its shape. It grows deeper towards the bulkhead, which is where the load is, and people write about it as though Ettore had seen it in a dream.
 
-## The first ones needed help
+Peter Giddings, who owned one of the cars built for Lyon in 1924, remembered it differently. The first six, he wrote, had straight rails, and the frames twisted. Only then was a triangular piece fixed along the bottom edge below the bulkhead. The prototype, chassis 4323, seems to agree with him: Bonhams described its rails as apparently those of a Type 23, 90 millimetres deep, with an extra section and a gusset added underneath in the middle.
 
-The shape of the Type 35 rail is often praised: it grows deeper towards the bulkhead, where the load is greatest. The first cars did not have it. Peter Giddings, who owned one of the 1924 Lyon cars, wrote that the first six had straight-sided rails, and that the frames twisted. Only then was a triangular section fixed along the lower edge below the bulkhead.
+So the famous curve looks very much like a repair that turned out well. On the later cars it was simply pressed into the rail from the start. I have been told that the early pieces were bolted on, but I have not seen it in print.
 
-The prototype, chassis 4323, seems to tell the same story. Bonhams described its rails as apparently taken straight from the Type 23, 90 mm deep, with an extra section and a gusset added underneath in the middle.
+## The cheapest offer
 
-So the famous curve seems to have started life as a repair. The production rail has that depth in its own shape.
+The same editor says that Ettore did not greatly mind who pressed his rails, or exactly what steel they used, as long as the price was right. Original rails are said to vary in thickness and in composition, depending on the year, the model and who had sent in the best quote.
 
-## Whoever was cheapest
+It is not the most romantic thing ever written about him, but it is worth remembering when somebody condemns a frame because it does not match the one next to it. It could be a fake. It could also be from the other supplier.
 
-By the same account, Ettore Bugatti did not much mind who pressed his rails, or from exactly which steel, provided the price was right. Original rails are said to differ in thickness and composition depending on period, model and supplier.
-
-If that is right, it matters to anyone judging a frame today. A rail that does not match its neighbour in another car is not a fake for that reason alone.
-
-## What we do not know
-
-How the strengthening piece on the first cars was fastened. We have heard that it was bolted on, but have not found that in print.
-
-Which steelworks did the pressing, and which rails came from whom. The account covers the 1920s and 1930s in general and does not single out the Grand Prix cars. A supplier’s invoice or a set of thickness measurements from documented frames would settle a good deal.
+I should add that his account covers the twenties and thirties in general and not the Grand Prix cars in particular, and that he names no firms. One old invoice would be worth more than this whole page.

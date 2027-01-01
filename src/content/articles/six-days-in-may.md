@@ -1,6 +1,6 @@
 ---
 title: Six days in May
-summary: Chassis 4871 is said to have raced in Sicily on 6 May 1928. By 12 May it was registered to a woman in Paris. Can both be true?
+summary: "Did chassis 4871 race in Sicily before it won in Dijon? The calendar says hardly. The scratches on its side are less sure."
 section: Cars
 types: ['35']
 updated: 2026-12-31
@@ -18,13 +18,13 @@ evidence:
   why: The win is in Motor Sport and in an agency photograph. The Bugatti revue gives the number plate and the chassis. Some race lists say 16 May.
 - claim: She registered the car on 12 May 1928
   level: hearsay
-  why: Michael Mueller wrote it on a forum in 2012. We do not know what he took it from.
+  why: Michael Mueller wrote it on a forum in 2012. I do not know what he took it from.
 - claim: 4871 was a works car in the Targa Florio on 6 May 1928
   level: hearsay
-  why: Hugh Conway said so and most later accounts repeat him. We have found no document from the time.
+  why: Hugh Conway said so and most later accounts repeat him. I have found no document from the time.
 - claim: The car had carried a spare wheel before Dijon
   level: probable
-  why: Our reading of the marks in the 1928 photograph.
+  why: My reading of the marks in the 1928 photograph.
 - claim: The car was blue before it was red
   level: hearsay
   why: One visitor's account after Villa d'Este in 2024. Blue patches show in later photographs.
@@ -67,54 +67,40 @@ sources:
   note: The Best of Show award.
 ---
 
-The woman in the cockpit has just won a four-hour race. She is Jannine Jennky, it is 17 May 1928, and the car is a Type 35C, chassis 4871.
+On 17 May 1928 Jannine Jennky won a four-hour race at Dijon in a Type 35C, and somebody from the Rol agency was there to take her picture before she had even climbed out.
 
 <figure class="wide"><img src="/figures/4871-dijon-1928.jpg" alt="Jannine Jennky, goggles on her forehead, sits in a pale Bugatti with the number 74, surrounded by men in caps; a man perched on the side of the car holds flowers" width="990" height="625"><figcaption>Dijon, 17 May 1928. Agence Rol, public domain. Source: gallica.bnf.fr / BnF. Cropped.</figcaption></figure>
 
-Louis Chiron was in the race too. *Motor Sport* has him leading early on, then stopping, then chasing her until he retired on lap 22. She covered 28 laps at about 122 km/h.
+It was no gift. Louis Chiron was in the race as well, and *Motor Sport* has him leading, stopping, and then chasing her until his car gave up on lap 22. She did 28 laps at about 122 km/h. All of that is well recorded, and nobody argues about it. What people argue about is where the car had been eleven days earlier.
 
-It is a good story, and nobody disputes it. The trouble starts eleven days earlier.
+## The Sicilian story
 
-## The Sicilian claim
+Look up chassis 4871 and you will read that it began life as a works car in the Targa Florio, on 6 May. Bugatti says so, and so did the auction house that sold it in 2020. If you follow the claim back, it ends with Hugh Conway, who wrote the books the rest of us copy from. He was right about most things, which is why hardly anybody checks.
 
-Look the car up and you will read that it first ran as a factory entry in the Targa Florio, on 6 May. The auction house that sold it in 2020 says so. So does Bugatti.
+In 2012 Michael Mueller put a different version on a Bugatti forum. The Paris showroom had sold the car to Jennky, he wrote, and it was registered in her name on 12 May.
 
-Follow the claim back and it leads to one man, the historian Hugh Conway. He was usually right.
+That leaves six days to get a tired racing car off Sicily and across to France, put it right, sell it and do the paperwork. I have waited longer than that for a parcel. It is not impossible, but somebody would have had to hurry.
 
-## The calendar
+The list of suspects is short, at least. *Motor Sport* named the factory drivers, and only two of them had two-litre cars: Chiron, who came fourth, and Count Brilli-Peri, whose rear axle mounting failed early on. If 4871 was in Sicily, it was one of those two. I have looked at the photographs I could find and cannot tell either car from its sisters.
 
-In 2012 Michael Mueller, writing on a Bugatti forum, gave a different account. The Paris showroom sold the car to Jennky, he said, and she registered it on 12 May.
+## The scratch
 
-That leaves six days. In that time a tired racing car has to leave Sicily, reach France, be put right, be sold and get its papers.
-
-*Motor Sport* named the factory drivers. Two had two-litre cars: Louis Chiron, who finished fourth, and Count Brilli-Peri, whose rear axle mounting failed early on. If 4871 was there, it was one of those two. In the photographs we have seen, neither car can be identified.
-
-## What the car says
-
-Now look at its left side at Dijon.
+So I went back to Dijon and looked at the side of the car instead.
 
 <figure><img src="/figures/4871-dijon-1928-detail.jpg" alt="Close view of the left side of the car behind the bonnet strap: a curved scratch, dark scuffs and a patch where the paint is gone" width="880" height="980"><figcaption>The same photograph, closer. The curved mark is where a spare wheel would sit.</figcaption></figure>
 
-There is a curved scratch, a set of scuffs and a patch of missing paint. Later that summer the car was photographed in Spain with a spare wheel strapped to exactly this place.
+Behind the bonnet strap there is a curved scratch, some scuffing and a patch where the paint is gone. Later that summer the car was photographed in Spain with a spare wheel strapped to exactly that spot. It looks, then, as if it had already carried a spare before Dijon, and for long enough to rub through the paint. For a car registered five days earlier that is quick work.
 
-So it seems to have carried a spare before Dijon, and for long enough to wear through the paint. That is a lot of wear for a car five days on the road.
+I find this harder to explain away than the calendar. The car had been used, and not gently. The scratch does not say where, though, and a few weeks of testing at the factory would have left the same mark as a lap of Sicily.
 
-It looks like a car that had already worked for a living. It does not say where. Factory testing would leave the same marks as Sicily.
+## What became of it
 
-## Afterwards
+Jennky went on racing it through 1928, in Spain and on the hill climbs around Paris. Jean de Maleplane seems to have had it the year after. In 1932 it passed to a driver called Bernasconi, who is said to have hung on to it until 1958, and then it went to Belgium.
 
-Jennky kept racing it through 1928, in Spain and on the hill climbs around Paris. Jean de Maleplane seems to have had it in 1929. In 1932 it went to a driver named Bernasconi, who is said to have kept it until 1958. Then it went to Belgium.
-
-It has been repaired mechanically but never made new. The paint you see now is red and badly cracked, and there is said to be blue beneath it. In 2024 it won Best of Show at Chantilly, scars and all.
-
-## See it and hear it
+It has been repaired so that it can be driven, but nobody has ever made it new. These days it is red, or what is left of red, and there is said to be blue underneath. In 2024 it was Best of Show at Chantilly all the same.
 
 <figure class="wide film"><a href="https://www.youtube.com/watch?v=gD0g8ggGPTo" data-video="gD0g8ggGPTo"><b>Play the sound</b><span>Type 35C at the Concorso d’Eleganza Villa d’Este, 2024</span></a><figcaption>Just under two minutes, by Fede22. Turn the volume up. Loads from YouTube when you press play.</figcaption></figure>
 
 <figure class="wide film"><a href="https://www.youtube.com/watch?v=EvqnJ334rDk" data-video="EvqnJ334rDk"><b>Play the film</b><span>1928 Bugatti Type 35C Grand Prix</span></a><figcaption>Made by Gooding & Company for the 2020 auction. Lovely to look at, but remember who was selling. Loads from YouTube when you press play.</figcaption></figure>
 
-## What would settle it
-
-The factory sales register, for three cars: 4869, 4870 and 4871. If you have seen those lines, we would like to know.
-
-Until then, our answer is: perhaps, but we would not put it on the plaque.
+The argument could be ended in a minute by anyone with access to the factory sales register and the lines for 4869, 4870 and 4871. If that is you, please write. Until then I would say perhaps, and leave it off the plaque.

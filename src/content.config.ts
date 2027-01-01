@@ -2,6 +2,10 @@ import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { file, glob } from 'astro/loaders';
 
+// Every picture needs a credit. In articles, lead: false keeps it in the list only.
+const picture = (image: any) => z.object({ src: image(), alt: z.string(), caption: z.string().optional(), credit: z.string(), url: z.string().url().optional(), licence: z.string().optional(), lead: z.boolean().default(true) }).optional();
+const level = z.enum(['documented', 'probable', 'hearsay']);
+
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: ({ image }) => z.object({
@@ -12,12 +16,28 @@ const articles = defineCollection({
     updated: z.coerce.date(),
     order: z.number(),
     draft: z.boolean().default(false),
-    // Picture for the list and, unless lead is false, for the top of the article. Every picture needs a credit.
-    image: z.object({ src: image(), alt: z.string(), caption: z.string().optional(), credit: z.string(), url: z.string().url().optional(), licence: z.string().optional(), lead: z.boolean().default(true) }).optional(),
-    evidence: z.array(z.object({ claim: z.string(), level: z.enum(['documented', 'probable', 'hearsay']), why: z.string() })).min(1),
+    image: picture(image),
+    evidence: z.array(z.object({ claim: z.string(), level, why: z.string() })).min(1),
     sources: z.array(z.object({ title: z.string(), url: z.string().url().optional(), note: z.string().optional(), incomplete: z.boolean().default(false) })).min(1),
   }).refine((a) => a.draft || !a.sources.some((s) => s.incomplete), {
     message: 'A published article cannot have an incomplete source. Complete it or keep draft: true.',
+  }),
+});
+// One file per unrestored car, named after the chassis number. The text answers "How original is it?".
+const cars = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/cars' }),
+  schema: ({ image }) => z.object({
+    model: z.string(),
+    type: z.string(),
+    summary: z.string(),
+    order: z.number(),
+    draft: z.boolean().default(false),
+    story: z.string().optional(), // id of the article about this car
+    image: picture(image),
+    facts: z.array(z.object({ label: z.string(), value: z.string() })).min(1),
+    life: z.array(z.object({ when: z.string(), what: z.string(), level })).min(1),
+    open: z.array(z.string()).min(1),
+    sources: z.array(z.object({ title: z.string(), url: z.string().url().optional(), note: z.string() })).min(1),
   }),
 });
 const links = defineCollection({
@@ -29,4 +49,4 @@ const links = defineCollection({
     place: z.string().optional(),
   }),
 });
-export const collections = { articles, links };
+export const collections = { articles, cars, links };

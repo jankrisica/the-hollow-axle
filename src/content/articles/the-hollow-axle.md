@@ -1,15 +1,15 @@
 ---
 title: Why the axle is hollow
-summary: The front axle of a Type 35 was bored from end to end, sealed at the tips and only then bent to shape. The springs pass straight through it.
+summary: "The springs of a Type 35 go straight through the front axle. Making room for them took a long drill, a hot fire and a smith who could think ahead."
 section: Workshop
 types: ['35', '51']
 updated: 2026-12-31
 order: 2
 image:
-  src: ../../assets/axle-silhouette.jpg
-  alt: 'Silhouette of the front axle, which is also the logo of this site'
-  credit: 'Own drawing'
-  lead: false
+  src: ../../assets/ntm-51-axle.jpg
+  alt: 'Front of a bare metal Bugatti Type 51: a curved axle with a square eye at each side and a leaf spring passing through each eye'
+  caption: A Type 51 of 1931. On the left the spring comes out through the eye in the axle.
+  credit: 'Own photo, National Technical Museum, Prague'
 evidence:
 - claim: The axle was forged, bored through, closed at the ends and then bent
   level: probable
@@ -37,38 +37,24 @@ sources:
   note: Another tubular front axle of the time.
 ---
 
-The springs of a Type 35 do not hang from the front axle, and they are not clamped to it. They go through it.
+On an ordinary car of the twenties the front springs sit on the axle and are clamped to it. On a Type 35 they go through it, in one side and out of the other, as if the axle had been built around them. It sounds like the kind of idea that somebody has over dinner and the workshop has to live with afterwards.
 
-To make that possible, the axle was made the hard way.
+What the workshop did was this. It took a straight forged bar and bored a hole through the middle of it, lengthwise. Two square windows were cut for the springs. Then the tips were forged shut, so that from the outside nobody could tell the thing was hollow, and only after that was it bent into the familiar dropped shape, machined and polished.
 
-## The order of work
-
-1. **Forge it straight.** The axle starts as a straight bar.
-2. **Bore it.** One long hole goes right across the middle.
-3. **Cut two windows.** These are the square openings for the springs.
-4. **Close the ends.** The tips are forged solid again. From now on nobody can see that the axle is hollow.
-5. **Bend it.** Only now does the middle drop and the axle take its shape. Then it is machined and polished.
-
-The bending comes last, and that is the difficult part. The windows are cut while the bar is straight, so the smith had to know beforehand where the bend would leave them.
-
-## Watch it being done
+The awkward part is the order. The windows were cut while the bar was still straight, which means the smith had to know where they would end up once it was bent. There was an easier way, of course, and that was to leave the axle solid.
 
 <figure class="wide film"><a href="https://www.youtube.com/watch?v=TauDPvBwodM" data-video="TauDPvBwodM"><b>Play the film</b><span>Bugatti Type 35 Hollow Front Axle: The Forging Process</span></a><figcaption>Film by Shed Racing, Ivan Dutton's channel. In the 1980s he found many original axles badly worn, and began forging accurate copies by traditional methods. The film loads from YouTube when you press play.</figcaption></figure>
 
-## Why go to the trouble?
+## What they got for it
 
-Metal in the middle of a bar does little of the work when the bar is bent. Take it out and you lose a good deal of weight but little stiffness. Bugatti gives the finished axle as about ten kilograms.
+When a bar bends, the metal in the middle of it does very little of the work. Take it out and you save a good deal of weight and give away hardly any stiffness. Bugatti puts the finished axle at about ten kilograms, and on an axle every kilogram counts, because the lighter it is, the better the wheels can follow the road.
 
-A light axle also lets the wheels follow the road more easily.
+The springs are held in their windows by wedges rather than bolts, and that turned out to be handy too: put in a different wedge and you have changed the angle of the axle.
 
-There is one more advantage. The springs are held in their windows by wedges, not bolts. Change the wedge and you change the angle of the axle.
+<figure class="wide"><img src="/figures/ntm-35-axle.jpg" alt="Front corner of an old blue Type 35, with the leaf spring coming out of the square eye of the axle" width="698" height="500"><figcaption>The same arrangement on a Type 35 of 1925. <span class="credit">Own photo, National Technical Museum, Prague.</span></figcaption></figure>
 
-## What you see when the spring is out
+None of the hollow part shows on a finished car. You have to pull the spring out, and then there it is in the wall of the window, the end of the bore on its way through. I know it from a photograph of a Type 51 axle, so the later cars had it as well.
 
 <figure class="wide"><img src="/figures/spring-seat.svg" alt="A spring seat seen from the front, first with the leaf spring in place, then empty, with the bore visible in the side wall" width="1240" height="470"><figcaption>Own sketch, not to scale.</figcaption></figure>
 
-With the spring in place, that is all there is to see. Take the spring out, and there is a hole in the wall of the window: the bore, on its way through. We have seen it on an axle from a Type 51 too.
-
-## Not the only one
-
-Tubular front axles were not a Bugatti secret. The front-drive Miller racing car of 1924 had one. We do not know whether anyone passed the springs through before Bugatti did, so you will not find the word *first* here.
+Hollow front axles were not a Molsheim secret. The front-drive Miller had a tubular one in 1924. Whether anyone else had threaded the springs through before Bugatti did, I don't know, so I make no claims about who got there before whom. I did name a website after it, though.
