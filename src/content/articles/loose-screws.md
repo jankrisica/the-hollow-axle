@@ -9,6 +9,13 @@ types:
 - '51'
 updated: 2026-12-31
 order: 6
+image:
+  src: ../../assets/4959-wire.jpg
+  alt: 'Side of an old racing Bugatti: two rows of small screws joined by thin twisted wire, with worn blue paint around them'
+  caption: 'The wire on chassis 4959, a Type 35B that raced in 1930.'
+  credit: 'Deborah / Tomás Del Coro'
+  url: https://commons.wikimedia.org/wiki/File:1930_Bugatti_Type_35B_Grand_Prix_(54584014345).jpg
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 evidence:
 - claim: The wire stops the body screws from working out
   level: documented

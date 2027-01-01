@@ -27,6 +27,9 @@ h3{font-size:1.4375rem}
 .hero a{color:var(--sky)}.hero a:hover{color:#fff}
 .intro{padding:3rem var(--pad) 4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:2.5rem 4.5rem}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:2rem}
+.list li{display:grid;grid-template-columns:clamp(5.5rem,24%,11rem) 1fr;gap:0 1.25rem;align-items:start}.list li>div:only-child{grid-column:1/-1}
+.thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.list h3{margin-top:-.15em}
 .list p{margin:.4rem 0 0}
 .meta{color:var(--soft);font-size:1rem}
 .draft{margin-left:.7em;padding:.05em .5em;border:1px solid currentColor;font-weight:500}
@@ -42,6 +45,7 @@ h3{font-size:1.4375rem}
 .film a,.film iframe{display:flex;width:100%;aspect-ratio:16/9;border:0;background:var(--ink)}
 .film a{flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.5rem;text-align:center;color:var(--paper);text-decoration:none}
 .film b{font-weight:500;font-size:1.5rem;border:1px solid;padding:.5rem 1.4rem}.film a:hover b{background:var(--paper);color:var(--ink)}
+.prose .credit{font-size:.875rem}.prose .credit a{color:inherit}
 .prose table{margin:0 0 1.5rem;display:block;overflow-x:auto;border-collapse:collapse;font-size:1.0625rem;line-height:1.35;font-variant-numeric:tabular-nums}
 .prose th,.prose td{text-align:left;padding:.55rem 1.1rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:top}
 @media(max-width:46rem){.prose table td{white-space:nowrap}}

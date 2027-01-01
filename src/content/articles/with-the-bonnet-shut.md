@@ -9,6 +9,12 @@ types:
 - '51'
 updated: 2026-12-31
 order: 4
+image:
+  src: ../../assets/4871-front-1928.jpg
+  alt: 'Front of a racing Bugatti in 1928: radiator behind a wire guard, a large brake drum inside one wheel and a cast eight-spoke wheel on the other side'
+  caption: 'A Type 35C at Dijon in 1928. The radiator sits behind a stone guard, and the brake drum fills the wheel.'
+  credit: 'Agence Rol, 1928, public domain. Source: gallica.bnf.fr / BnF'
+  url: https://gallica.bnf.fr/ark:/12148/btv1b53198784s
 evidence:
 - claim: A hole high in the right side of the bonnet marks a supercharged Type 35
   level: documented

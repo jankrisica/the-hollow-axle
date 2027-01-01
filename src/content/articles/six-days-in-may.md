@@ -6,6 +6,12 @@ types: ['35']
 updated: 2026-12-31
 order: 2
 draft: true
+image:
+  src: ../../assets/4871-dijon-1928.jpg
+  alt: 'Jannine Jennky in a Bugatti with the number 74, surrounded by men in caps'
+  credit: 'Agence Rol, 1928, public domain. Source: gallica.bnf.fr / BnF'
+  url: https://gallica.bnf.fr/ark:/12148/btv1b53198784s
+  lead: false
 evidence:
 - claim: Jannine Jennky won the Coupe de Bourgogne on 17 May 1928 in 4871
   level: documented

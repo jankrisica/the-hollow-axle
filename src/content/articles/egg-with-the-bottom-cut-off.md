@@ -6,6 +6,12 @@ types: ['35', '37', '39']
 updated: 2026-12-31
 order: 3
 draft: true
+image:
+  src: ../../assets/4871-front-1928.jpg
+  alt: 'Front of a racing Bugatti in 1928, its radiator behind a wire guard'
+  caption: 'The radiator of a Type 35C in 1928, behind a stone guard.'
+  credit: 'Agence Rol, 1928, public domain. Source: gallica.bnf.fr / BnF'
+  url: https://gallica.bnf.fr/ark:/12148/btv1b53198784s
 evidence:
 - claim: The shape comes from an egg, not a horseshoe
   level: probable

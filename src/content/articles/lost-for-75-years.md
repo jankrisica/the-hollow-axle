@@ -5,6 +5,13 @@ section: Cars
 types: ['35']
 updated: 2026-12-31
 order: 1
+image:
+  src: ../../assets/4959-tail.jpg
+  alt: 'The tail of a Bugatti, bare metal stained dark and scratched, with a brown leather seat in front of it'
+  caption: 'The tail of 4959 as it is today.'
+  credit: 'Deborah / Tomás Del Coro'
+  url: https://commons.wikimedia.org/wiki/File:1930_Bugatti_Type_35B_Grand_Prix_(54584014345).jpg
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 evidence:
 - claim: 4959 is the car Louis Chiron drove to second place on 4 May 1930
   level: probable

@@ -6,6 +6,11 @@ types:
 - '35'
 updated: 2026-12-31
 order: 7
+image:
+  src: ../../assets/paint-layers.jpg
+  alt: 'Drawing of a paint chip: blue on top, then red, blue, green and pale blue down to bare metal'
+  caption: 'What a chip in the paint could show, in the order given by the Bugatti revue.'
+  credit: 'Own drawing'
 evidence:
 - claim: 4914 was green when it won at Monaco in 1929
   level: documented

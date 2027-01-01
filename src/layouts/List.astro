@@ -1,12 +1,16 @@
 ---
+import { Image } from 'astro:assets';
 const { articles } = Astro.props;
 ---
 <ul class="list">
   {articles.map(({ id, data }: any) => (
     <li>
-      <h3><a href={`/articles/${id}/`}>{data.title}</a></h3>
-      <p>{data.summary}</p>
-      <p class="meta">{data.section}{data.draft && <b class="draft">Draft</b>}</p>
+      {data.image && <a class="thumb" href={`/articles/${id}/`} tabindex="-1" aria-hidden="true"><Image src={data.image.src} alt="" width={480} height={360} fit="cover" /></a>}
+      <div>
+        <h3><a href={`/articles/${id}/`}>{data.title}</a></h3>
+        <p>{data.summary}</p>
+        <p class="meta">{data.section}{data.draft && <b class="draft">Draft</b>}</p>
+      </div>
     </li>
   ))}
 </ul>

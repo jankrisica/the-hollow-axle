@@ -5,6 +5,11 @@ section: Workshop
 types: ['35', '51']
 updated: 2026-12-31
 order: 2
+image:
+  src: ../../assets/axle-silhouette.jpg
+  alt: 'Silhouette of the front axle, which is also the logo of this site'
+  credit: 'Own drawing'
+  lead: false
 evidence:
 - claim: The axle was forged, bored through, closed at the ends and then bent
   level: probable

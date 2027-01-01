@@ -34,5 +34,8 @@ Every push to `main` goes live. `git revert` and push to undo.
 
 | File | Author | Licence |
 |---|---|---|
+| `src/assets/4959-*.jpg` | Crops of the same photograph as below | CC BY-SA 4.0 |
+| `src/assets/4871-*.jpg` | Crops of the Agence Rol photograph of 17 May 1928 | Public domain, credit: gallica.bnf.fr / BnF |
+| `src/assets/paint-layers.jpg`, `axle-silhouette.jpg` | Own drawings | – |
 | `public/figures/4871-dijon-1928*.jpg` | Agence Rol, 1928, [original](https://gallica.bnf.fr/ark:/12148/btv1b53198784s). Cropped. | Public domain, credit: gallica.bnf.fr / BnF |
 | `src/assets/type-35b-4959.jpg`, `public/og.jpg` | Deborah Del Coro / Tomás Del Coro, [original](https://commons.wikimedia.org/wiki/File:1930_Bugatti_Type_35B_Grand_Prix_(54584014345).jpg). Background replaced, colours slightly muted. | CC BY-SA 4.0, including our edited version |
