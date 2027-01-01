@@ -23,6 +23,8 @@ Race pages are single files in `src/pages/races/`, each with its own poster colo
 
 Links live in `src/data/links.yaml`. Every link must say what it is about.
 
+Films: paste the embed code from YouTube (Share, Embed) inside `<figure class="wide film">…<figcaption>…</figcaption></figure>`. Use the address `www.youtube-nocookie.com` (the privacy-enhanced mode in the YouTube form), add `loading="lazy"` and leave out the `?si=…` part, which is only a share tag.
+
 ## Publish our own words and drawings only
 
 No scans, no photos without a licence, no Bugatti Trust drawings.
@@ -46,8 +48,8 @@ Every push to `main` goes live. `git revert` and push to undo.
 | `src/drawings/the-hollow-axle.svg` | Own drawing of the steps described in the Bugatti revue, not to scale | Own |
 | `src/assets/mulhouse-*.jpg`, `public/figures/mulhouse-*.jpg` | Jan's own photographs, Musée National de l'Automobile, Mulhouse | Own. The museum allows private use; ask before any commercial use |
 | `src/assets/ntm-*.jpg`, `public/figures/ntm-*.jpg` | Jan's own photographs, National Technical Museum, Prague, exhibition Vavříny s vůní benzínu, 2021–22 | Own |
-| `public/figures/madonie-1928.svg` | Own drawing. Road from OpenStreetMap (OSRM, January 2027), coast from Natural Earth | Road data ODbL, credit: © OpenStreetMap contributors |
-| `public/figures/madonie-1928-poster.svg` | The same map in the colours of the Targa Florio page | As above |
+| `public/figures/madonie-1928.svg` | Own drawing. Road from OpenStreetMap (OSRM, January 2027), coast from Natural Earth, lettering Josefin Slab (OFL) | Road data ODbL, credit: © OpenStreetMap contributors |
+| `public/figures/madonie-1928-poster.svg` | The same drawing in the colours of the Targa Florio page | As above |
 | `src/assets/races/targa-caltavuturo.jpg` | Davide Mauro, [original](https://commons.wikimedia.org/wiki/File:Panorama_di_Caltavuturo.jpg). Cropped slightly, reduced. | CC BY-SA 4.0 |
 | `src/assets/races/targa-madonie.jpg` | Biggs, [original](https://www.flickr.com/photos/ee_biggs/26480846869/) | CC BY 2.0 |
 | `src/assets/races/targa-gangi.jpg` | Michele Ursino, [original](https://www.flickr.com/photos/micurs/6230500609/). Cropped. | CC BY-SA 2.0 |

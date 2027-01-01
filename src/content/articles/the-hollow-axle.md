@@ -43,7 +43,7 @@ What the workshop did was this. It took a straight forged bar and bored a hole t
 
 The awkward part is the order. The windows were cut while the bar was still straight, which means the smith had to know where they would end up once it was bent. There was an easier way, of course, and that was to leave the axle solid.
 
-<figure class="wide film"><a href="https://www.youtube.com/watch?v=TauDPvBwodM" data-video="TauDPvBwodM"><b>Play the film</b><span>Bugatti Type 35 Hollow Front Axle: The Forging Process</span></a><figcaption>Film by Shed Racing, Ivan Dutton's channel. In the 1980s he found many original axles badly worn, and began forging accurate copies by traditional methods. The film loads from YouTube when you press play.</figcaption></figure>
+<figure class="wide film"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/TauDPvBwodM" title="Bugatti Type 35 Hollow Front Axle: The Forging Process" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>Film by Shed Racing, Ivan Dutton's channel. In the 1980s he found many original axles badly worn, and began forging accurate copies by traditional methods.</figcaption></figure>
 
 ## What they got for it
 

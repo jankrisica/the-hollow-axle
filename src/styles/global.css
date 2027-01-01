@@ -43,9 +43,7 @@ h3{font-size:1.4375rem}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.3rem,1vw,.75rem)}
 .prose figcaption{font-size:1rem;color:var(--soft);margin-top:.6rem}
 @media(min-width:70rem){.prose .wide{margin-inline:-9rem}}
-.film a,.film iframe{display:flex;width:100%;aspect-ratio:16/9;border:0;background:var(--ink)}
-.film a{flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.5rem;text-align:center;color:var(--paper);text-decoration:none}
-.film b{font-weight:500;font-size:1.5rem;border:1px solid;padding:.5rem 1.4rem}.film a:hover b{background:var(--paper);color:var(--ink)}
+.film iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:var(--ink)}
 .prose .credit{font-size:.875rem}.prose .credit a{color:inherit}
 .prose table{margin:0 0 1.5rem;display:block;overflow-x:auto;border-collapse:collapse;font-size:1.0625rem;line-height:1.35;font-variant-numeric:tabular-nums}
 .prose th,.prose td{text-align:left;padding:.55rem 1.1rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:top}

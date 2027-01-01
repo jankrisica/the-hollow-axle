@@ -40,7 +40,7 @@ In the spring of 1928 somebody was going round the mountains of Sicily writing o
 
 Her name was Eliška Junková, or Elisabeth Junek on the entry lists, and she came from Prague. She had been there the year before and had been fourth after the first lap, ten seconds behind a works Bugatti, when the steering broke and threw her and her husband off the road. Neither was badly hurt. This time she came about a month early, and she had a new Type 35B, painted black and yellow.
 
-<figure><img src="/figures/madonie-1928.svg" alt="Map of the circuit: from the start inland through Cerda, Caltavuturo, Polizzi and Collesano, down to the coast at Campofelice and back along a 7 km straight" width="1000" height="1040"><figcaption>One lap in 1928, driven anticlockwise. I drew it along today's roads, which come out about seven kilometres shorter than the lap they raced. <span class="credit">Own drawing. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></figcaption></figure>
+<figure class="wide"><img src="/figures/madonie-1928.svg" alt="Map of the circuit: from the start inland through Cerda, Caltavuturo, Polizzi and Collesano, down to the coast at Campofelice and back along a 7 km straight" width="1160" height="1060"><figcaption>One lap in 1928, driven anticlockwise. The map is new, only the manner is old. I drew it along today's roads, which come out about seven kilometres shorter than the lap they raced. <span class="credit">Own drawing. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</span></figcaption></figure>
 
 ## 6 May 1928
 

@@ -79,7 +79,7 @@ The winner, after 462 kilometres and more than four hours, was André Dubonnet, 
 
 In June 2026 the British dealer William I'Anson released a film about 4791, in which he says that it is Dubonnet's car.
 
-<figure class="wide film"><a href="https://www.youtube.com/watch?v=YZJljwJVi-I" data-video="YZJljwJVi-I"><b>Play the film</b><span>100 Years Later: The Remarkable Story of This Bugatti Type 35</span></a><figcaption>By William I'Anson Ltd, who sold the car. Loads from YouTube when you press play.</figcaption></figure>
+<figure class="wide film"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YZJljwJVi-I" title="100 Years Later: The Remarkable Story of This Bugatti Type 35" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>By William I'Anson Ltd, who sold the car.</figcaption></figure>
 
 It may well be. But the same dealer had advertised the same car three years earlier, and that time he wrote that its history was known except for the first six years. Alsace did not come up.
 
